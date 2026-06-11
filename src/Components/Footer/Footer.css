@@ -1,0 +1,30 @@
+.footer{
+    background-color: #363431 !important;
+}
+
+.footer-img{
+  border-radius: 50%;
+  height: 80px;
+  width: 80px;
+  top:70%;
+}
+p{
+    color:#c0bebc !important;
+}
+.contato i{
+    color: #C9A14A !important;
+    margin-right: 10px;
+}
+.icons{
+    display: flex;
+    gap: 20px;
+    color: #C9A14A !important;
+}
+.navegacao a{
+color:#c0bebc !important;
+text-decoration: none;
+}
+.navegacao a:hover{
+ color: #C9A14A !important;
+text-decoration: underline;
+}

@@ -1,0 +1,36 @@
+.Nav-img{
+  border-radius: 50%;
+  height: 60px;
+  width: 60px;
+}
+.container-fluid {
+    position: relative;
+    
+}
+
+.navbar-nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    gap: 20px;
+}
+.nav-collapse{
+  justify-content: center;
+}
+.navbar {
+  background-color: #363431 !important;
+}
+
+.nav-link{
+  color:#c0bebc !important;
+  font-weight: 500;
+    transition: 0.3s;
+    text-align: center;
+    
+}
+.nav-link:hover{
+  color:#C9A14A !important;
+  font-weight: 500;
+  transition: 0.3s;
+  text-decoration: underline;
+}

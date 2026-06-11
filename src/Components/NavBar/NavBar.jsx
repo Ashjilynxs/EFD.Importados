@@ -6,7 +6,7 @@ function NavBar() {
 
     return(
         <>
-        <nav className="navbar navbar-expand-lg bg-body-tertiary">
+        <nav className="navbar navbar-expand-lg">
   <div className="container-fluid">
     <a className="navbar-brand" href="/inicial"><img src="/EFD_logo.png" alt="Simbolo" className="Nav-img"/></a>
     <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -15,22 +15,19 @@ function NavBar() {
     <div className="collapse navbar-collapse" id="navbarNav">
       <ul className="navbar-nav">
         <li className="nav-item">
-          <a className="nav-link active" aria-current="page" href="/inicial">Inicial</a>
+          <Link className="nav-link" aria-current="page" to="/inicial">Inicial</Link>
         </li>
         <li className="nav-item">
-          <Link className="nav-link active" to="/sobre">Sobre nós</Link>
+          <Link className="nav-link" to="#">Perfumes</Link>
         </li>
         <li className="nav-item">
-          <Link className="nav-link active" to="#">Perfumes</Link>
+          <a className="nav-link" href="#">Cremes</a>
         </li>
         <li className="nav-item">
-          <a className="nav-link active" href="#">Cremes</a>
+          <a className="nav-link" href="#">Body splashes</a>
         </li>
         <li className="nav-item">
-          <a className="nav-link active" href="#">Body splashes</a>
-        </li>
-        <li className="nav-item">
-          <a className="nav-link active" href="#">Kits</a>
+          <a className="nav-link" href="#">Kits</a>
         </li>
       </ul>
     </div>
