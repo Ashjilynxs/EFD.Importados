@@ -1,24 +1,7 @@
 import './Inicial.css'
-import { useEffect } from 'react'
+
 
 function Inicial() {
-  useEffect(() => {
-
-        const slides = document.querySelectorAll('.slide');
-
-        let index = 0;
-
-        setInterval(() => {
-
-            slides[index].classList.remove('active');
-
-            index = (index + 1) % slides.length;
-
-            slides[index].classList.add('active');
-
-        }, 3000);
-
-    }, []);
 
   return (
     <>
@@ -57,13 +40,6 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
 </div>
           </div>
 
-          <div className="carousel-item">
-            <img
-              src="/carrossel1v.png"
-              className="d-block w-100"
-              alt="img 3"
-            />
-          </div>
         </div>
 
         <button
@@ -284,34 +260,35 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
       </p>
 
       <div className="produto-card">
-        <img src="/bombshell.png" alt="" />
+        <img src="/img1.png" alt="" />
         <div>
-          <span>BODY MIST 250ML</span>
-          <h4>Bombshell</h4>
-          <p>Peônia • Maracujá • Musk</p>
-          <strong>R$ 149</strong>
+          <span>BODY SPLASH 250ML</span>
+          <h4>Love spell</h4>
+          <p>Lilás • Jasmim • Lírio do vale</p>
+          <strong>R$ 100,00 </strong>
         </div>
       </div>
 
       <div className="produto-card">
-        <img src="/pure-seduction.png" alt="" />
+        <img src="/img2.png" alt="" />
         <div>
-          <span>BODY MIST 250ML</span>
-          <h4>Pure Seduction</h4>
-          <p>Ameixa • Frésia • Musk</p>
-          <strong>R$ 149</strong>
+          <span>BODY SPLASH 250ML</span>
+          <h4>Bare vanilla</h4>
+          <p>Baunilha • Orquidea • Âmbar</p>
+          <strong>R$ 100,00</strong>
         </div>
       </div>
 
       <div className="produto-card">
-        <img src="/love-spell.png" alt="" />
+        <img src="/img3.png" alt="" />
         <div>
-          <span>BODY MIST 250ML</span>
-          <h4>Love Spell</h4>
-          <p>Cereja • Pêssego • Jasmim</p>
-          <strong>R$ 149</strong>
+          <span>BODY SPLASH 250ML</span>
+          <h4>Midnight bloom</h4>
+          <p>Flor da lua • Baunilha cremosa • Praliné</p>
+          <strong>R$ 100,00</strong>
         </div>
       </div>
+         <a href='#' className='ver-todos'> VER TODOS OS BODY SPLASHES → </a>
 
     </div>
 
@@ -329,41 +306,41 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
       </p>
 
       <div className="produto-card">
-        <img src="/creme1.png" alt="" />
+        <img src="/img4.png" alt="" />
         <div>
-          <span>CREME 200ML</span>
-          <h4>Oud Velvet Cream</h4>
-          <p>Oud • Baunilha • Karité</p>
-          <strong>R$ 189</strong>
+          <span>CREME 236ML</span>
+          <h4>Velvet Dream</h4>
+          <p>Frutas cítricas • Frutas cítricas • Florais delicadas</p>
+          <strong>R$ 65,67</strong>
         </div>
       </div>
 
       <div className="produto-card">
-        <img src="/creme2.png" alt="" />
+        <img src="/img5.png" alt="" />
         <div>
-          <span>LOÇÃO 236ML</span>
-          <h4>VS Bare Vanilla</h4>
-          <p>Baunilha • Sândalo • Musk</p>
-          <strong>R$ 159</strong>
+          <span>CREME 236ML</span>
+          <h4>Angel Dream</h4>
+          <p>Ameixa • Frésia • Camomila</p>
+          <strong>R$ 65,67</strong>
         </div>
       </div>
 
       <div className="produto-card">
-        <img src="/creme3.png" alt="" />
+        <img src="/img6.png" alt="" />
         <div>
-          <span>CREME 150ML</span>
-          <h4>Rose Gold Butter</h4>
-          <p>Rosa • Ouro • Argan</p>
-          <strong>R$ 219</strong>
+          <span>CREME 236ML</span>
+          <h4>Honey Dream</h4>
+          <p>Cereja • Âmbar • Açúcar</p>
+          <strong>R$ 65,67</strong>
         </div>
       </div>
-
+        <a href='#' className='ver-todos'> VER TODOS OS CREMES → </a>
     </div>
 
   </div>
 
 </section>
-    
+
     </>
   )
 }

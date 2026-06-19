@@ -1,5 +1,34 @@
+@media (max-width: 768px){
+
+    h1{
+        font-size: 2rem;
+    }
+
+    h3{
+        font-size: 1.5rem !important;
+    }
+
+    p{
+        font-size: 0.9rem;
+    }
+
+    .banner4,
+    .banner5,
+    .banner3{
+        padding: 20px;
+    }
+
+}
 .carrossel img{
-    height: 600px;
+    height: 80hv;
+    width: 100%;
+    object-fit: cover;
+}
+@media (max-width: 768px){
+
+    .carrossel img{
+        height: 400px;
+    }
 
 }
 .carousel-caption{
@@ -7,7 +36,8 @@
     left: 8%;
     top: 50%;
     transform: translateY(-50%);
-    width: 500px;
+    width: 90%;
+    max-width: 500px;
     text-align: left;
     right: auto;
     bottom: auto;
@@ -22,27 +52,37 @@
     font-size: 50px;
 }
 .carousel-caption2{
-    position: absolute;
-    left: 35%;
-    top: 30%;
-    transform: translateY(-50%);
-    width: 500px;
+        position: absolute;
+    top: 50%;
+    left: 65%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 600px;
+
     text-align: center;
-    right: auto;
-    bottom: auto;
+
     font-family: 'Cormorant Garamond', serif;
-    color:#000000 !important;
-    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    color: #000000 !important;
 }
 .carousel-caption2 strong{
     color:#000000 !important;
 
 }
 .carousel-caption2 h3{
-    font-size: 50px;
+    font-size: clamp(2rem, 4vw, 4rem);
+    line-height: 1.1;
 }
 .carousel-caption2 p{
+    font-size: clamp(0.9rem, 1.5vw, 1.2rem);
+    line-height: 1.5;
+    max-width: 500px;
+    margin: 20px auto 0;
     color: white !important;
+}
+@media (max-width: 768px){
+    .carousel-caption2 p{
+        display: none;
+    }
 }
 .banner2{
     background-color: #363431;
@@ -63,6 +103,7 @@
     border-radius: 0 !important;
     font-family: 'Cormorant Garamond', serif !important;
     margin-bottom: 25%;
+   
 }
  .card .card-img-top{
     border-radius: 0 !important;
@@ -93,13 +134,26 @@
    border: 1px solid #C9A14A !important;
    transform: translateY(-5px);
 }
+@media (max-width: 768px){
+
+    .produto-card{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .produto-card img{
+        width: 120px;
+        height: 120px;
+    }
+
+}
 .divider{
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 10px;
     width: 200px;
-    margin-left: 45%;
+    margin: 0 auto;
 }
 
 .divider::before,
@@ -108,20 +162,18 @@
     flex: 1;
     height: 1px;
     background: #C9A14A;
-    margin-top: 35%;
 }
 
 .divider span{
     color: #C9A14A;
     font-size: 14px;
-    margin-top: 35%;
 }
 .titulo{
     margin-top: 1%;
     text-align: center;
     font-family: 'Cormorant Garamond', serif !important;
     color: white;
-    margin-bottom: 1%;
+    margin-bottom: 1%;  
 }
 .banner4{
     background-color:  #363431;
@@ -170,13 +222,15 @@
     color: #C9A14A;
     margin-top: 10%;
 }
-.destaque{
+.destaque, .topo{
 
   display: flex;
   align-items: center;
   gap: 10px;
   margin-left: 16%;
   margin-bottom: 5px;
+  width: 90%;
+margin: auto;
 }
 .linha{
     margin-top: 10%;
@@ -192,9 +246,11 @@
 }
 .texto-topo{
      display: flex;
-  gap: 1000px;
-  align-items: center;
-  margin-bottom: 1%;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
 }
 .topo a{
     color: #c28b2c !important;
@@ -202,23 +258,46 @@
 .topo a:hover{
     font-weight: bold;
 }
+@media (max-width: 768px){
+
+    .texto-topo{
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
 .banner5{
     background-color: #0D0B08;
-  
+    padding-bottom: 50px;
    
 }
 .banner5 img{
     width: 100%;
     height: 500px;
+    object-fit: cover;
   
+}
+@media (max-width: 768px){
+
+    .banner5 img{
+        height: 250px;
+    }
+
 }
 
 .categorias-container{
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 40px;
-}
 
+}
+@media (max-width: 992px){
+
+    .categorias-container{
+        grid-template-columns: 1fr;
+    }
+
+}
 .categoria-coluna h1{
     color: white;
     font-size: 3rem;
@@ -270,4 +349,14 @@
 
 .produto-card strong{
     color: #d8a441;
+}
+.ver-todos{
+    color:#b58a34;
+    text-decoration: underline;
+
+    
+}
+.ver-todos:hover{
+    transform: translateY(-1);
+    font-weight: bold;
 }
