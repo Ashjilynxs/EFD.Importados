@@ -3,22 +3,20 @@
   height: 60px;
   width: 60px;
 }
-.container-fluid {
-    position: relative;
-    
-}
+
 
 .navbar-nav {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
+   
     gap: 20px;
 }
-.nav-collapse{
+.navbar-collapse {
   justify-content: center;
+
+
 }
 .navbar {
   background-color: #363431 !important;
+  border-bottom:1px solid black;
 }
 
 .nav-link{
@@ -28,6 +26,7 @@
     text-align: center;
     
 }
+
 .nav-link:hover{
   color:#C9A14A !important;
   font-weight: 500;
