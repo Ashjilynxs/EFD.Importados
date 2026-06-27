@@ -1,15 +1,93 @@
+import'./Sobre_nos.css'
 
 function Sobre_nos (){
     return(
         <>
+    <section className="banner1">
+      <div className="overlay">
+        <div className="conteudo">
+          <span className="subtitulo">NOSSA HISTÓRIA</span>
 
-        <p>A EDF Importados é uma empresa especializada na importação e comercialização de perfumes e cremes árabes, trazendo ao público brasileiro produtos marcados pela sofisticação, qualidade e tradição da perfumaria oriental.
+          <h1>
+            Uma Jornada pelo <br />
+            <span className="dourado">Oriente</span> em Fragrâncias
+          </h1>
 
-O principal objetivo da empresa é oferecer experiências únicas de beleza e cuidado pessoal, conectando os clientes ao universo dos aromas intensos, elegantes e marcantes característicos da cultura árabe. A EDF Importados busca selecionar produtos autênticos, com fragrâncias exclusivas e ingredientes de alta qualidade, proporcionando luxo, autoestima e bem-estar em cada detalhe.
+          <p>
+            Nascemos da paixão por fragrâncias raras e autênticas,
+            trazendo o melhor do Oriente Médio diretamente para você.
+          </p>
 
-Além de trabalhar com perfumes de longa duração e cremes hidratantes diferenciados, a empresa também tem como missão tornar os produtos árabes mais acessíveis e conhecidos no mercado brasileiro, valorizando a diversidade cultural e a excelência da perfumaria internacional.
+          <div className="estatisticas">
+            <div>
+              <h2>100%</h2>
+              <span>ORIGINAIS</span>
+            </div>
 
-Com compromisso, confiança e dedicação aos clientes, a EDF Importados procura sempre inovar e acompanhar as tendências do mercado, oferecendo produtos que unem elegância, personalidade e autenticidade.</p>
+            <div>
+              <h2></h2>
+              <span></span>
+            </div>
+
+            <div>
+              <h2>20+</h2>
+              <span>FRAGRÂNCIAS EXCLUSIVAS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section className="origem">
+  <div className="origem-container">
+
+    <div className="origem-imagens">
+      <img src="/perfume-principal.jpg" alt="" className="img-principal"/>
+
+      <div className="certificado">
+        <span>🏆</span>
+        <div>
+          <p>CERTIFICADO</p>
+          <strong>100% Autêntico</strong>
+        </div>
+      </div>
+
+      <img src="/oud.jpg" alt="" className="img-secundaria"/>
+    </div>
+
+    <div className="origem-texto">
+      <span className="subtitulo">NOSSA ORIGEM</span>
+
+      <h2>
+        Nascida do Amor pelas
+        <span> Fragrâncias do Oriente</span>
+      </h2>
+
+      <p>
+        A EFD Importados nasceu da paixão por fragrâncias exclusivas...
+      </p>
+
+      <p>
+        Durante meses buscamos os melhores fornecedores...
+      </p>
+
+      <p>
+        Hoje somos referência em perfumes importados...
+      </p>
+
+      <div className="fundador">
+        <img src="/fundador.jpg" alt="" />
+        <div>
+          <h4>EFD Importados</h4>
+          <span>Curadoria de Fragrâncias</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
 
         </>
     )

@@ -1,0 +1,147 @@
+.banner1 {
+  min-height: 100vh;
+  background-image: url('/historia1.png');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  width: 100%;
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.78);
+  display: flex;
+  align-items: center;
+}
+
+.conteudo {
+  max-width: 700px;
+  margin-left: 60px;
+  color: white;
+}
+
+.subtitulo {
+  color: #c9a14a;
+  letter-spacing: 6px;
+  font-size: 0.85rem;
+  display: block;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: 4rem;
+  font-weight: 300;
+  line-height: 1.1;
+  margin-bottom: 25px;
+}
+
+.dourado {
+  color: #c9a14a;
+  font-style: italic;
+}
+
+.conteudo p {
+  color: #d8d8d8;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 50px;
+}
+
+.estatisticas {
+  display: flex;
+  gap: 50px;
+}
+
+.estatisticas h2 {
+  color: #c9a14a;
+  font-size: 2.2rem;
+  margin-bottom: 5px;
+}
+
+.estatisticas span {
+  color: #999;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+}
+.origem{
+  background:#0d0b08;
+  padding:100px 5%;
+}
+
+.origem-container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:80px;
+}
+
+.origem-imagens{
+  position:relative;
+  flex:1;
+}
+
+.img-principal{
+  width:100%;
+  border:1px solid rgba(201,161,74,.2);
+}
+
+.img-secundaria{
+  position:absolute;
+  width:180px;
+  bottom:-30px;
+  right:-30px;
+  border:3px solid #0d0b08;
+}
+
+.certificado{
+  position:absolute;
+  top:30px;
+  left:-20px;
+  background:#1a1712;
+  border:1px solid rgba(201,161,74,.3);
+  padding:15px 20px;
+  display:flex;
+  gap:15px;
+  color:#C9A14A;
+}
+
+.origem-texto{
+  flex:1;
+  color:white;
+}
+
+.subtitulo{
+  color:#C9A14A;
+  letter-spacing:5px;
+  font-size:.8rem;
+}
+
+.origem-texto h2{
+  font-size:3.5rem;
+  margin:20px 0;
+  font-family: serif;
+}
+
+.origem-texto h2 span{
+  color:#C9A14A;
+  font-style:italic;
+}
+
+.origem-texto p{
+  color:#b8b8b8;
+  line-height:1.8;
+  margin-bottom:25px;
+}
+
+.fundador{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  margin-top:40px;
+}
+
+.fundador img{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+}
