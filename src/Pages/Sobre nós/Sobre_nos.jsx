@@ -42,7 +42,7 @@ function Sobre_nos (){
   <div className="origem-container">
 
     <div className="origem-imagens">
-      <img src="/perfume-principal.jpg" alt="" className="img-principal"/>
+      <img src="/historia2.png" alt="" className="img-principal"/>
 
       <div className="certificado">
         <span>🏆</span>
@@ -52,7 +52,7 @@ function Sobre_nos (){
         </div>
       </div>
 
-      <img src="/oud.jpg" alt="" className="img-secundaria"/>
+      <img src="/historia3.png" alt="" className="img-secundaria"/>
     </div>
 
     <div className="origem-texto">
