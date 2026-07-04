@@ -145,3 +145,271 @@ h1 {
   height:60px;
   border-radius:50%;
 }
+.offers-section {
+  background: #181512;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  color: #fff;
+}
+
+.offers-label {
+  color: #b99139;
+  font-size: 11px;
+  letter-spacing: 6px;
+  margin-bottom: 15px;
+}
+
+.offers-label span {
+  display: inline-block;
+  width: 80px;
+  height: 1px;
+  background: #b99139;
+  vertical-align: middle;
+  margin: 0 15px;
+}
+
+.offers-section h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: 400;
+}
+
+.offers-section h2 em {
+  color: #c89d38;
+  font-style: italic;
+}
+
+.offers-section .text-center p {
+  color: #aaa;
+  max-width: 520px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+.offer-card {
+  min-height: 270px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.offer-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.85),
+    rgba(0, 0, 0, 0.35)
+  );
+}
+
+.offer-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.75),
+    transparent
+  );
+}
+
+.offer-content {
+  position: absolute;
+  left: 22px;
+  right: 22px;
+  bottom: 22px;
+  z-index: 2;
+}
+
+.offer-tag {
+  color: #c89d38;
+  font-size: 10px;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.offer-tag span {
+  display: inline-block;
+  width: 25px;
+  height: 1px;
+  background: #c89d38;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.offer-content h3 {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.offer-content p {
+  color: #ddd;
+  font-size: 13px;
+  line-height: 1.7;
+  font-style: italic;
+}
+
+.offer-content a {
+  color: #c89d38;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.offer-card:hover {
+  transform: translateY(-6px);
+  transition: 0.3s;
+}
+.hero {
+    min-height: 100vh;
+    background: #191612;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+/* Fundo árabe */
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:url("/images/pattern-arabic.png");
+    background-size:650px;
+    opacity:.08;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:radial-gradient(circle at center,
+    rgba(0,0,0,.15),
+    rgba(0,0,0,.65));
+}
+
+.container{
+    position:relative;
+    z-index:2;
+}
+
+.subtitle{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:18px;
+    color:#b89032;
+    font-size:12px;
+    letter-spacing:5px;
+    margin-bottom:25px;
+}
+
+.subtitle span{
+    width:70px;
+    height:1px;
+    background:#b89032;
+}
+
+.hero h1{
+    font-family:Georgia, serif;
+    color:#fff;
+    font-size:68px;
+    line-height:1.05;
+    margin-bottom:25px;
+}
+
+.hero h1 span{
+    color:#d2a640;
+    font-style:italic;
+}
+
+.hero p{
+    max-width:760px;
+    margin:auto;
+    color:#bdbdbd;
+    line-height:1.9;
+    font-size:20px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin:50px 0;
+}
+
+.btn-gold {
+    width: 280px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background: linear-gradient(180deg, #d6af4d 0%, #bf9332 100%);
+    color: #111;
+
+    border: none;
+    border-radius: 0;
+
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: .3s;
+    box-shadow: 0 8px 20px rgba(191,147,50,.25);
+}
+
+.btn-gold:hover{
+    background: linear-gradient(180deg,#e3bd58,#cca03b);
+    transform: translateY(-2px);
+    color:#111;
+}
+
+.btn-outline-gold{
+    background:transparent;
+    border:1px solid #8c6d24;
+    color:#c99d39;
+    padding:16px 35px;
+    border-radius:0;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.btn-outline-gold:hover{
+    background:#c99d39;
+    color:#111;
+}
+
+.hero-features{
+    display:flex;
+    justify-content:center;
+    gap:45px;
+    flex-wrap:wrap;
+    color:#9f9f9f;
+}
+
+.hero-features div{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:15px;
+}
+
+.hero-features svg{
+    color:#c99d39;
+}
+.hero::before{
+    background:url("/images/pattern-arabic.png");
+    background-size:650px;
+    opacity:.08;
+}
