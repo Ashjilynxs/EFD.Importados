@@ -24,10 +24,10 @@ function NavBar() {
           <Link className="nav-link" to="/perfumes">Perfumes</Link>
         </li>
         <li className="nav-item">
-          <a className="nav-link" href="#">Cremes</a>
+          <Link className="nav-link" to="/cremes">Cremes </Link>
         </li>
         <li className="nav-item">
-          <a className="nav-link" href="#">Body splashes</a>
+          <Link className="nav-link" to="/bodysplash">Body Splash </Link>
         </li>
         <li className="nav-item">
           <a className="nav-link" href="#">Kits</a>
