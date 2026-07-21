@@ -20,7 +20,7 @@
 
 }
 .carrossel img{
-    height: 80hv;
+    height: 80vh;
     width: 100%;
     object-fit: cover;
 }
@@ -28,6 +28,7 @@
 
     .carrossel img{
         height: 400px;
+        object-fit: cover;
     }
 
 }
@@ -77,13 +78,28 @@
     line-height: 1.5;
     max-width: 500px;
     margin: 20px auto 0;
-    color: white !important;
+    color: rgb(0, 0, 0) !important;
 }
 @media (max-width: 768px){
-    .carousel-caption2 p{
-        display: none;
-    }
+    .carousel-caption2{
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 320px;
+    text-align: center;
+  }
+
+  .carousel-caption2 h3{
+    font-size: 1.6rem !important;
+    line-height: 1.1;
+  }
+
+  .carousel-caption2 p{
+    display: none;
+  }
 }
+    
 .banner2{
     background-color: #363431;
     text-align: center;

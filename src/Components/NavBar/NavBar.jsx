@@ -21,7 +21,7 @@ function NavBar() {
           <Link className="nav-link" aria-current="page" to="/inicial">Inicial</Link>
         </li>
         <li className="nav-item">
-          <Link className="nav-link" to="#">Perfumes</Link>
+          <Link className="nav-link" to="/perfumes">Perfumes</Link>
         </li>
         <li className="nav-item">
           <a className="nav-link" href="#">Cremes</a>

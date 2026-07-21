@@ -115,7 +115,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
   <div className="card-body">
     <h5 className="card-title">Perfumes Árabes</h5>
     <p className="card-text">Oud, Rose, Amber e as mais raras essências orientais.</p>
-    <a href="#" className="btn">Explorar<i class="bi bi-arrow-right"></i></a>
+    <a href="/perfumes" className="btn">Explorar<i class="bi bi-arrow-right"></i></a>
   </div>
 </div>
     </div>
@@ -172,7 +172,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
            <div className='texto-topo'>
            <p> Fragrâncias selecionadas por nossos especialistas </p> 
            
-           <a href='#' className='ver-todos'> VER TODOS OS PERFUMES → </a> 
+           <a href='/perfumes' className='ver-todos'> VER TODOS OS PERFUMES → </a> 
            </div>
            </div> 
            <div className="container text-center">
@@ -246,7 +246,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
 
   <div className="categorias-container">
 
-    {/* BODY SPLASHES */}
+
     <div className="categoria-coluna">
 
       <div className='destaque'>
@@ -292,7 +292,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
 
     </div>
 
-    {/* CREMES */}
+
     <div className="categoria-coluna">
 
       <div className='destaque'>
