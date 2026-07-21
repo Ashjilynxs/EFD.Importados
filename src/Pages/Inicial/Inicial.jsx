@@ -125,7 +125,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
   <div className="card-body">
     <h5 className="card-title">Cremes</h5>
     <p className="card-text style={{:hover}}">Hidratação profunda com fragrâncias sofisticadas.</p>
-    <a href="#" className="btn">Explorar<i class="bi bi-arrow-right"></i></a>
+    <a href="/cremes" className="btn">Explorar<i class="bi bi-arrow-right"></i></a>
   </div>
 </div>
     </div>
@@ -135,7 +135,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
   <div className="card-body">
     <h5 className="card-title">Body Splash</h5>
     <p className="card-text">Os mais icônicos splashes e loções originais.</p>
-    <a href="#" className="btn">Explorar <i class="bi bi-arrow-right"></i></a>
+    <a href="/bodysplash" className="btn">Explorar <i class="bi bi-arrow-right"></i></a>
   </div>
 </div>
     </div>
@@ -288,7 +288,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
           <strong>R$ 100,00</strong>
         </div>
       </div>
-         <a href='#' className='ver-todos'> VER TODOS OS BODY SPLASHES → </a>
+         <a href='/bodysplash' className='ver-todos'> VER TODOS OS BODY SPLASHES → </a>
 
     </div>
 
@@ -334,7 +334,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
           <strong>R$ 65,67</strong>
         </div>
       </div>
-        <a href='#' className='ver-todos'> VER TODOS OS CREMES → </a>
+        <a href='cremes' className='ver-todos'> VER TODOS OS CREMES → </a>
     </div>
 
   </div>

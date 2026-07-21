@@ -1,0 +1,423 @@
+.page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 12% 15%,
+      rgba(180, 130, 70, 0.08),
+      transparent 30%
+    ),
+    #080808;
+  color: #f5f1e8;
+  padding: 42px 0 90px;
+}
+
+.container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 34px;
+  color: #8f8b84;
+  font-size: 0.8rem;
+}
+
+.breadcrumb a {
+  color: #aaa59c;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.breadcrumb a:hover {
+  color: #d6b56f;
+}
+
+.breadcrumb strong {
+  color: #d6b56f;
+  font-weight: 500;
+}
+
+.productSection {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(400px, 0.9fr);
+  gap: 70px;
+  align-items: start;
+}
+
+.gallery {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 2;
+  padding: 9px 15px;
+  border: 1px solid rgba(218, 184, 107, 0.45);
+  background: rgba(10, 10, 10, 0.82);
+  color: #d8b76e;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  border-radius: 3px;
+}
+
+.imageArea {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(
+      circle,
+      rgba(196, 150, 93, 0.12),
+      transparent 52%
+    ),
+    linear-gradient(145deg, #151515, #0c0c0c);
+  border: 1px solid #232323;
+  overflow: hidden;
+}
+
+.productImage {
+  width: 85%;
+  max-height: 560px;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+}
+
+.imageArea:hover .productImage {
+  transform: scale(1.035);
+}
+
+.productInfo {
+  padding-top: 8px;
+}
+
+.brand {
+  display: block;
+  margin-bottom: 13px;
+  color: #d1ac62;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+}
+
+.productInfo h1 {
+  margin: 0;
+  max-width: 650px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.4rem, 5vw, 4.5rem);
+  font-weight: 400;
+  line-height: 1.03;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 22px;
+  color: #9e9a92;
+  font-size: 0.84rem;
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+  color: #cda85f;
+}
+
+.stars i {
+  font-size: 0.72rem;
+}
+
+.separator {
+  color: #4d4b47;
+}
+
+.divider {
+  height: 1px;
+  margin: 28px 0;
+  background: #262626;
+}
+
+.shortDescription {
+  margin: 0;
+  color: #b3afa7;
+  line-height: 1.8;
+  font-size: 0.96rem;
+}
+
+.productMeta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  margin-top: 28px;
+  background: #262626;
+  border: 1px solid #262626;
+}
+
+.productMeta div {
+  min-height: 84px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 17px;
+  background: #0d0d0d;
+}
+
+.productMeta span {
+  margin-bottom: 7px;
+  color: #716e68;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.productMeta strong {
+  color: #ded9cf;
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+
+.priceArea {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 32px 0 25px;
+}
+
+.priceArea del {
+  margin-bottom: 4px;
+  color: #6f6d69;
+  font-size: 0.93rem;
+}
+
+.price {
+  color: #d9b46a;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.installment {
+  margin-top: 8px;
+  color: #84817c;
+  font-size: 0.78rem;
+}
+
+.purchaseArea {
+  display: flex;
+  gap: 12px;
+}
+
+.quantityBox {
+  height: 56px;
+  display: grid;
+  grid-template-columns: 44px 48px 44px;
+  align-items: center;
+  border: 1px solid #303030;
+  background: #111;
+}
+
+.quantityBox button {
+  height: 100%;
+  border: 0;
+  background: transparent;
+  color: #d6d0c5;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.quantityBox button:hover {
+  background: #1c1c1c;
+}
+
+.quantityBox span {
+  text-align: center;
+  color: #f2eee5;
+  font-size: 0.9rem;
+}
+
+.buyButton {
+  min-height: 56px;
+  flex: 1;
+  border: 1px solid #d5ae5d;
+  background: #d5ae5d;
+  color: #17130b;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.buyButton i {
+  margin-right: 10px;
+}
+
+.buyButton:hover {
+  background: #e2c276;
+  transform: translateY(-2px);
+}
+
+.total {
+  margin: 13px 0 0;
+  color: #8c8881;
+  font-size: 0.8rem;
+  text-align: right;
+}
+
+.total strong {
+  color: #d7b36a;
+}
+
+.security {
+  display: grid;
+  gap: 15px;
+  margin-top: 32px;
+  padding-top: 26px;
+  border-top: 1px solid #252525;
+}
+
+.security > div {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.security i {
+  width: 34px;
+  color: #caa65e;
+  font-size: 1.15rem;
+  text-align: center;
+}
+
+.security span {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  color: #706d68;
+  font-size: 0.75rem;
+}
+
+.security strong {
+  color: #bab5ac;
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.detailsSection {
+  margin-top: 85px;
+  border-top: 1px solid #262626;
+}
+
+.detailsSection > input {
+  display: none;
+}
+
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  overflow-x: auto;
+}
+
+.tabs button {
+  position: relative;
+  padding: 18px 0;
+  border: none;
+  background: transparent;
+  color: #8f8b84;
+  font: inherit;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.tabs button:hover {
+  color: #d5b56d;
+}
+
+.tabs button.activeTab {
+  color: #d5b56d;
+}
+
+.tabs button.activeTab::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  background: #d5b56d;
+}
+
+.tabContents {
+  min-height: 260px;
+  padding: 38px 0;
+}
+
+.tabContents article {
+  display: block;
+}
+
+.tabContents h2 {
+  margin: 0 0 24px;
+  color: #f2eee7;
+  font-size: 1.7rem;
+}
+
+.tabContents p {
+  margin: 0 0 18px;
+  color: #aaa69e;
+  font-size: 0.96rem;
+  line-height: 1.9;
+}
+
+.benefitsList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 30px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.benefitsList li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #aaa69e;
+  line-height: 1.7;
+}
+
+.benefitsList i {
+  margin-top: 4px;
+  color: #d5b56d;
+}
+
+@media (max-width: 700px) {
+  .tabs {
+    gap: 22px;
+  }
+
+  .benefitsList {
+    grid-template-columns: 1fr;
+  }
+}
