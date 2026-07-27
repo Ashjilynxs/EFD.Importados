@@ -320,8 +320,21 @@
 }
 
 .detailsSection {
+  width: 100%;
+  height: auto;
+  min-height: auto;
   margin-top: 85px;
   border-top: 1px solid #262626;
+  overflow: visible;
+}
+
+.tabContents {
+  width: 100%;
+  height: auto;
+  min-height: 260px;
+  max-height: none;
+  padding: 38px 0 70px;
+  overflow: visible;
 }
 
 .detailsSection > input {
@@ -329,11 +342,12 @@
 }
 
 .tabs {
+
   display: flex;
   align-items: center;
   gap: 32px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-  overflow-x: auto;
+  overflow: visible;
 }
 
 .tabs button {
@@ -368,10 +382,7 @@
   background: #d5b56d;
 }
 
-.tabContents {
-  min-height: 260px;
-  padding: 38px 0;
-}
+
 
 .tabContents article {
   display: block;

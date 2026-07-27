@@ -4,40 +4,185 @@ import styles from "./BodySplash.module.css";
 
 const bodySplashes = [
   {
-    id: 1,
-    name: "Love Spell",
-    brand: "Victoria's Secret",
-    gender: "Feminino",
-    size: "250 ml",
-    price: 100,
-    oldPrice: null,
-    image: "/asadC.png",
-    badge: "MAIS VENDIDO",
+  id: 1,
+  name: "Bare Vanilla",
+  brand: "Victoria's Secret",
+  type: "Body Splash",
+  gender: "Feminino",
+  size: "250 ml",
+  price: 100,
+  image: "/barevanillaB.png",
 
-    description: `O Asad Body Cream, da Ard Al Zaafaran, é um creme hidratante corporal premium inspirado na icônica fragrância Asad. Desenvolvido para proporcionar hidratação intensa e uma experiência sensorial sofisticada, une cuidado diário com a elegância da perfumaria árabe.
 
-Sua fórmula nutritiva hidrata profundamente, deixando a pele macia, sedosa e delicadamente perfumada ao longo do dia. A fragrância marcante combina acordes orientais, amadeirados e especiados, proporcionando uma sensação de luxo, sofisticação e personalidade.
+  profileDescription:
+    "Bare Vanilla de Victoria's Secret é um body splash Oriental Baunilha Feminino. Sua fragrância combina a doçura envolvente da baunilha cremosa com um toque quente de cashmere, criando um aroma sofisticado, aconchegante e irresistível. Perfeito para quem busca uma essência delicada, elegante e marcante para o dia a dia, proporcionando uma sensação de conforto e feminilidade a cada borrifada.",
 
-Ideal para ser utilizado sozinho ou em conjunto com o Asad Eau de Parfum, o creme potencializa a fixação da fragrância e prolonga a sensação de frescor, conforto e elegância durante todo o dia.`,
-
-    skinType: "Todos os tipos de pele",
-
-    textureDescription: `O Ard Al Zaafaran Asad Body Cream possui uma textura rica e densa, com consistência ultra premium em estilo pasta, que desliza facilmente sobre a pele e é rapidamente absorvida. Sua fórmula proporciona um toque seco e aveludado, garantindo hidratação intensa sem deixar sensação pegajosa, oleosa ou melada. O resultado é uma pele macia, confortável e delicadamente perfumada ao longo do dia.`,
-
-    ingredients: `O Ard Al Zaafaran Asad Body Cream contém uma base rica em manteiga de karité, óleo de amêndoas e agentes umectantes, combinada à identidade olfativa marcante inspirada no perfume Asad. Sua fórmula ajuda a nutrir, hidratar e manter a maciez natural da pele.`,
-
-    benefits: [
-      "Hidratação intensa e prolongada.",
-      "Nutre profundamente a pele.",
-      "Pele macia, hidratada e com toque aveludado.",
-      "Textura cremosa com rápida absorção.",
-      "Não deixa sensação oleosa.",
-      "Fragrância inspirada no perfume Asad.",
-      "Auxilia na maior fixação do perfume quando utilizado em conjunto.",
-      "Indicado para todos os tipos de pele.",
-      "Qualidade premium da Ard Al Zaafaran.",
-    ],
+  notes: {
+    top: ["Baunilha suave"],
+    heart: ["Cashmere"],
   },
+
+  intensity: "Suave · Envolvente",
+  intensityLevel: 75,
+
+  longevity: "3-5 horas",
+  longevityLevel: 75,
+
+  projection: "Moderada",
+  projectionLevel: 50,
+
+  sweetness: "Doce",
+  sweetnessLevel: 85,
+
+  occasions: [
+    "Uso diário",
+    "Encontros",
+  ],
+  season: [
+    "Outono",
+    "Inverno",
+  ],
+  howToUse:
+  "Aplique o Body Splash diretamente sobre a pele limpa, concentrando a borrifada nos pulsos, pescoço e colo. Para uma experiência ainda mais marcante, utilize após o banho ou combinado com um hidratante da mesma fragrância. Reaplique durante o dia para manter a pele delicadamente perfumada e com sensação de frescor."
+},
+{
+  id: 2,
+  name: "Love Spell",
+  brand: "Victoria's Secret",
+  type: "Body Splash",
+  gender: "Feminino",
+  size: "250 ml",
+  price: 100,
+  image: "/lovespellB.png",
+
+
+  profileDescription:
+    "Bare Vanilla de Victoria's Secret é um body splash Oriental Baunilha Feminino. Sua fragrância combina a doçura envolvente da baunilha cremosa com um toque quente de cashmere, criando um aroma sofisticado, aconchegante e irresistível. Perfeito para quem busca uma essência delicada, elegante e marcante para o dia a dia, proporcionando uma sensação de conforto e feminilidade a cada borrifada.",
+
+  notes: {
+  top: ["Pêssego"],
+  heart: ["Flor de Cerejeira"],
+},
+
+intensity: "Suave · Romântico",
+intensityLevel: 70,
+
+longevity: "3-5 horas",
+longevityLevel: 70,
+
+projection: "Moderada",
+projectionLevel: 60,
+
+sweetness: "Frutado Doce",
+sweetnessLevel: 75,
+
+occasions: [
+  "Uso diário",
+  "Passeios",
+  "Encontros",
+  "Dias quentes",
+],
+
+season: [
+  "Primavera",
+  "Verão",
+],
+
+  howToUse:
+  "Aplique o Body Splash diretamente sobre a pele limpa, concentrando a borrifada nos pulsos, pescoço e colo. Para uma experiência ainda mais marcante, utilize após o banho ou combinado com um hidratante da mesma fragrância. Reaplique durante o dia para manter a pele delicadamente perfumada e com sensação de frescor."
+},
+{
+  id: 3,
+  name: "Midnight Bloom",
+  brand: "Victoria's Secret",
+  type: "Body Splash",
+  gender: "Feminino",
+  size: "250 ml",
+  price: 100,
+  image: "/midnightbloomB.png",
+
+
+  profileDescription:
+  "Midnight Bloom de Victoria's Secret é um body splash Floral Feminino. Sua fragrância combina delicadas notas florais com um toque quente e aveludado de âmbar, criando um aroma sofisticado, misterioso e envolvente. Perfeito para quem busca uma essência elegante e marcante, ideal para destacar a feminilidade com um perfume confortável e irresistível, proporcionando uma sensação de charme e confiança a cada borrifada.",
+
+  notes: {
+  top: ["Notas Florais Delicadas"],
+  heart: ["Jasmim"],
+},
+
+intensity: "Moderada · Envolvente",
+intensityLevel: 80,
+
+longevity: "4-6 horas",
+longevityLevel: 80,
+
+projection: "Moderada",
+projectionLevel: 65,
+
+sweetness: "Floral Aveludado",
+sweetnessLevel: 60,
+
+occasions: [
+  "Noites",
+  "Encontros",
+  "Eventos",
+  "Uso diário",
+],
+
+season: [
+  "Outono",
+  "Inverno",
+],
+
+  howToUse:
+  "Aplique o Body Splash diretamente sobre a pele limpa, concentrando a borrifada nos pulsos, pescoço e colo. Para uma experiência ainda mais marcante, utilize após o banho ou combinado com um hidratante da mesma fragrância. Reaplique durante o dia para manter a pele delicadamente perfumada e com sensação de frescor."
+},
+{
+  id: 4,
+  name: "Radiant Aura",
+  brand: "Stella Dustin",
+  type: "Body Splash",
+  gender: "Feminino",
+  size: "250 ml",
+  price: 65.67,
+  image: "/radiantauraB.png",
+
+
+  profileDescription:
+  "Midnight Bloom de Victoria's Secret é um body splash Floral Feminino. Sua fragrância combina delicadas notas florais com um toque quente e aveludado de âmbar, criando um aroma sofisticado, misterioso e envolvente. Perfeito para quem busca uma essência elegante e marcante, ideal para destacar a feminilidade com um perfume confortável e irresistível, proporcionando uma sensação de charme e confiança a cada borrifada.",
+
+  notes: {
+  top: ["Notas Frescas"],
+  heart: ["Flores Brancas"],
+},
+
+intensity: "Suave · Luminoso",
+intensityLevel: 65,
+
+longevity: "3-5 horas",
+longevityLevel: 70,
+
+projection: "Leve a Moderada",
+projectionLevel: 50,
+
+sweetness: "Suave",
+sweetnessLevel: 45,
+
+occasions: [
+  "Uso diário",
+  "Pós-banho",
+  "Trabalho",
+  "Passeios",
+],
+
+season: [
+  "Primavera",
+  "Verão",
+],
+
+  howToUse:
+  "Aplique o Body Splash diretamente sobre a pele limpa, concentrando a borrifada nos pulsos, pescoço e colo. Para uma experiência ainda mais marcante, utilize após o banho ou combinado com um hidratante da mesma fragrância. Reaplique durante o dia para manter a pele delicadamente perfumada e com sensação de frescor."
+}
 ];
 
 const formatPrice = (value) =>
@@ -111,6 +256,7 @@ function ProductCard({ bodysplash }) {
 
 export default function BodySplash() {
   const [sort, setSort] = useState("relevance");
+  const [season, setSeason]= useState();
 
   const filteredBodysplashes = useMemo(() => {
     const result = [...bodySplashes];

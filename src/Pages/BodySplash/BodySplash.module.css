@@ -8,7 +8,7 @@
   --text: #f8f2e7;
   --muted: #8e877b;
 
-  min-height: 100vh;
+  min-height: 110px;
   background: var(--bg);
   color: var(--text);
   font-family: Georgia, "Times New Roman", serif;

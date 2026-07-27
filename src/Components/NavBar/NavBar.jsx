@@ -7,7 +7,7 @@ function NavBar() {
   const [aberto, setAberto] = useState(false);
     return(
         <>
-        <nav className="navbar navbar-expand-lg navbar-dark fixed-top">
+        <nav className="navbar navbar-expand-lg navbar-dark">
   <div className="container-fluid">
     <a className="navbar-brand" href="/inicial"><img src="/EFD_logo.png" alt="Simbolo" className="Nav-img"/></a>
     <button className="navbar-toggler"
@@ -30,7 +30,7 @@ function NavBar() {
           <Link className="nav-link" to="/bodysplash">Body Splash </Link>
         </li>
         <li className="nav-item">
-          <a className="nav-link" href="#">Kits</a>
+          <a className="nav-link" href="/kits">Kits</a>
         </li>
       </ul>
       </div>

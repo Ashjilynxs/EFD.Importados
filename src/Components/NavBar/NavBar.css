@@ -6,13 +6,10 @@
 
 
 .navbar-nav {
-   
     gap: 20px;
 }
 .navbar-collapse {
   justify-content: center;
-
-
 }
 .navbar {
   background-color: #363431 !important;

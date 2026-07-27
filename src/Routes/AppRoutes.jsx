@@ -10,6 +10,9 @@ import Cremes from "../Pages/Cremes/Cremes";
 import CremeDetalhes from "../Pages/CremeDetalhes/CremeDetalhes";
 import RolarParaCima from "../Components/RolarParaCima/RolarParaCima";
 import BodySplash from "../Pages/BodySplash/BodySplash";
+import BodySplashDetalhes from "../Pages/BodySplashDetalhes/BodySplashDetalhes";
+import Kits from "../Pages/Kits/Kits";
+import MonteSeuKit from "../Pages/MonteSeuKit/MonteSeuKit";
 
 function AppRoutes() {
   return (
@@ -32,6 +35,9 @@ function AppRoutes() {
          <Route path="/cremes" element={<Cremes />} />
          <Route path="/creme/:id" element={<CremeDetalhes />}/>
          <Route path="/bodysplash" element={<BodySplash />}/>
+          <Route path="/bodysplash/:id" element={<BodySplashDetalhes />}/>
+<Route path="/kits" element={<Kits />}/>
+          <Route path="/monteseukit" element={<MonteSeuKit/>}/>
       </Routes>
 
       <Footer />

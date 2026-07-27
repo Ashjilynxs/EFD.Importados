@@ -25,7 +25,7 @@ function Footer (){
         <ul>
             <p><h5><a href="/inicial">Incial</a></h5></p>
             <p><h5><a href="/perfumes">Perfumes</a></h5></p>   
-            <p><h5><a href="#">Body Splashes</a></h5></p>        
+            <p><h5><a href="/bodysplash">Body Splashes</a></h5></p>        
             <p><h5><a href="/cremes">Cremes</a></h5></p>       
             <p><h5><a href="/sobre">Sobre nós</a></h5></p>
         </ul>
