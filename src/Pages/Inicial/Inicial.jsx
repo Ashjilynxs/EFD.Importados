@@ -111,7 +111,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
   <div className="row">
     <div className="col">
       <div className="card" style={{width: '18rem'}}>
-  <img src="/card1.png" className="card-img-top" alt="..."/>
+  <img src="/Card1.png" className="card-img-top" alt="..."/>
   <div className="card-body">
     <h5 className="card-title">Perfumes Árabes</h5>
     <p className="card-text">Oud, Rose, Amber e as mais raras essências orientais.</p>
@@ -121,7 +121,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
     </div>
     <div className="col">
       <div className="card" style={{width: '18rem'}}>
-  <img src="/card2.png" className="card-img-top" alt="..."/>
+  <img src="/Card2.png" className="card-img-top" alt="..."/>
   <div className="card-body">
     <h5 className="card-title">Cremes</h5>
     <p className="card-text style={{:hover}}">Hidratação profunda com fragrâncias sofisticadas.</p>
@@ -131,7 +131,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
     </div>
     <div className="col">
       <div className="card" style={{width: '18rem'}}>
-  <img src="/card3.png" className="card-img-top" alt="..."/>
+  <img src="/Card3.png" className="card-img-top" alt="..."/>
   <div className="card-body">
     <h5 className="card-title">Body Splash</h5>
     <p className="card-text">Os mais icônicos splashes e loções originais.</p>
