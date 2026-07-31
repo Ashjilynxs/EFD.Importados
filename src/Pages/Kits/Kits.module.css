@@ -289,10 +289,12 @@
 
 .cardImageArea {
   position: relative;
-  display: grid;
+  display: flex;
   height: 315px;
+  padding: 24px;
   overflow: hidden;
-  place-items: center;
+  align-items: center;
+  justify-content: center;
   background:
     radial-gradient(
       circle at center,
@@ -303,14 +305,18 @@
 }
 
 .productImage {
-  width: 88%;
-  height: 88%;
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 88%;
+  max-height: 265px;
   object-fit: contain;
+  object-position: center;
   transition: transform 0.4s ease;
 }
 
 .card:hover .productImage {
-  transform: scale(1.04);
+  transform: scale(1.02);
 }
 
 .badge {
@@ -705,7 +711,14 @@
 
   .cardImageArea {
     height: 290px;
+    padding: 22px;
   }
+
+  .productImage {
+    max-width: 85%;
+    max-height: 240px;
+  }
+
 
   .customSection {
     padding: 65px 0;

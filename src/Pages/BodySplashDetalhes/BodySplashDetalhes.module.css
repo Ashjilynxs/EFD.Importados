@@ -200,6 +200,94 @@
   font-weight: 800;
   letter-spacing: 0.12em;
 }
+.purchaseArea {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.quantitySelector {
+  height: 54px;
+  display: grid;
+  grid-template-columns: 42px 1fr 42px;
+  align-items: center;
+  border: 1px solid rgba(201, 161, 74, 0.55);
+  background: #100e0b;
+}
+
+.quantitySelector button {
+  width: 42px;
+  height: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #c9a14a;
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.quantitySelector button:hover:not(:disabled) {
+  background: #c9a14a;
+  color: #100e0b;
+}
+
+.quantitySelector button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.quantitySelector span {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.cartButton,
+.buyButton {
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.cartButton:disabled,
+.buyButton:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.totalPrice,
+.total {
+  margin-top: 14px;
+  color: #aaa198;
+  text-align: right;
+}
+
+.totalPrice strong,
+.total strong {
+  color: #c9a14a;
+}
+
+@media (max-width: 600px) {
+  .purchaseArea {
+    grid-template-columns: 1fr;
+  }
+
+  .quantitySelector {
+    width: 140px;
+  }
+
+  .totalPrice,
+  .total {
+    text-align: left;
+  }
+}
 
 .total {
   margin-top: 14px;

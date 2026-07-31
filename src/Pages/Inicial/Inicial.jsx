@@ -18,27 +18,61 @@ function Inicial() {
               className="d-block w-100"
               alt="img 1"
             />
-            <div class="carousel-caption">
-              <h3>A arte do</h3>
-              <h3><strong>Perfume</strong></h3>
-             <h3>Oriental</h3>
-  <p>Descubra fragrâncias raras do Oriente Médio, cremes luxuosos e as icônicas loções Victoria's Secret — uma experiência sensorial inigualável.</p>
+            <div className="carousel-caption-home">
+
+    <span className="home-tag">
+        PERFUMES ÁRABES EXCLUSIVOS
+    </span>
+
+    <h1>
+        A arte do
+        <span>Perfume</span>
+        Oriental
+    </h1>
+
+    <p>
+        Descubra fragrâncias marcantes do Oriente Médio,
+        body splashes icônicos e cremes luxuosos para
+        transformar cada momento em uma experiência única.
+    </p>
+
+    <a href="/perfumes" className="home-btn">
+        EXPLORAR PERFUMES
+        <i className="bi bi-arrow-right"></i>
+    </a>
+
 </div>
           </div>
             
 
           <div className="carousel-item">
-            <img
-              src="/carrossel2vv.png"
-              className="d-block w-100"
-              alt="img 2"
-            />
-            <div class="carousel-caption2">
-              <h3>A magia do<strong> Dia dos Namorados </strong>em cada detalhe.</h3>
-    <p>Surpreenda quem você ama com fragrâncias marcantes, kits apaixonantes e cuidados especiais que transformam momentos em lembranças inesquecíveis.
-Uma experiência romântica criada para celebrar o amor com elegância e sofisticação.</p>
+  <img
+    src="/monteseukit.png"
+    className="d-block w-100"
+    alt="Monte seu kit personalizado"
+  />
+
+  <div className="carousel-caption-kit">
+    <span className="carousel-kit-etiqueta">
+      PRESENTES PERSONALIZADOS
+    </span>
+
+    <h2>
+      Monte seu kit
+      <strong> do seu jeito</strong>
+    </h2>
+
+    <p>
+      Escolha suas fragrâncias, cremes e body splashes favoritos
+      e crie um presente único para cada ocasião.
+    </p>
+
+    <a href="/monteseukit" className="carousel-kit-botao">
+      MONTAR MEU KIT
+      <i className="bi bi-arrow-right"></i>
+    </a>
+  </div>
 </div>
-          </div>
 
         </div>
 
@@ -111,7 +145,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
   <div className="row">
     <div className="col">
       <div className="card" style={{width: '18rem'}}>
-  <img src="/Card1.png" className="card-img-top" alt="..."/>
+  <img src="/card1.png" className="card-img-top" alt="..."/>
   <div className="card-body">
     <h5 className="card-title">Perfumes Árabes</h5>
     <p className="card-text">Oud, Rose, Amber e as mais raras essências orientais.</p>
@@ -121,7 +155,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
     </div>
     <div className="col">
       <div className="card" style={{width: '18rem'}}>
-  <img src="/Card2.png" className="card-img-top" alt="..."/>
+  <img src="/card2.png" className="card-img-top" alt="..."/>
   <div className="card-body">
     <h5 className="card-title">Cremes</h5>
     <p className="card-text style={{:hover}}">Hidratação profunda com fragrâncias sofisticadas.</p>
@@ -131,7 +165,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
     </div>
     <div className="col">
       <div className="card" style={{width: '18rem'}}>
-  <img src="/Card3.png" className="card-img-top" alt="..."/>
+  <img src="/card3.png" className="card-img-top" alt="..."/>
   <div className="card-body">
     <h5 className="card-title">Body Splash</h5>
     <p className="card-text">Os mais icônicos splashes e loções originais.</p>
@@ -148,7 +182,7 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
           <p className="card-text">
             Kits exclusivos para presentes inesquecíveis.
           </p>
-          <a href="#" className="btn">
+          <a href="/kits" className="btn">
             Explorar<i class="bi bi-arrow-right"></i>
           </a>
         </div>
@@ -160,84 +194,109 @@ Uma experiência romântica criada para celebrar o amor com elegância e sofisti
       </div>
     </section>
 
-    <section className='banner4'>
-      
-        <div className='destaque'> 
-          <div className='linha'></div>
-          <span className='subtitulo'>DESTAQUES</span>
-          </div> 
-          <div className='topo'> 
-            
-           <h1>Perfumes em Destaque</h1> 
-           <div className='texto-topo'>
-           <p> Fragrâncias selecionadas por nossos especialistas </p> 
-           
-           <a href='/perfumes' className='ver-todos'> VER TODOS OS PERFUMES → </a> 
-           </div>
-           </div> 
-           <div className="container text-center">
-  <div className="row">
-    <div className="col">
-      <div className="card" style={{width: '18rem'}}>
-  <img src="/Card2.0.png" className="card-img-top" alt="..."/>
-  <div className="card-body">
-    <h5 className="card-title1">Lattafa</h5>
-    <h5 className="card-title">Yara Elixir</h5>
-    <p className="card-text">Mandarina + Patchouli + Baunilha</p>
-    <div className='preco-btn'>
-    <p className='preco'>R$169,00</p>
-    <a href="#" className="btn"><i class="bi bi-plus-square"></i></a>
-    </div>
-    
-  </div>
-</div>
-    </div>
-    <div className="col">
-      <div className="card" style={{width: '18rem'}}>
-  <img src="/Card2.0.1.png" className="card-img-top" alt="..."/>
-  <div className="card-body">
-    <h5 className="card-title1">Al Wataniah</h5>
-    <h5 className="card-title">Sabah Al Ward</h5>
-     <p className="card-text">Morango + Jasmim + Caramelo</p>
-    <div className='preco-btn'>
-    <p className='preco'>R$169,00</p>
-    <a href="#" className="btn"><i class="bi bi-plus-square"></i></a>
-    </div>
-  </div>
-</div>
-    </div>
-    <div className="col">
-      <div className="card" style={{width: '18rem'}}>
-  <img src="/Card2.0.2.png" className="card-img-top" alt="..."/>
-  <div className="card-body">
-    <h5 className="card-title1">Lattafa</h5>
-    <h5 className="card-title">Atheeri</h5>
-    <p className="card-text">Flor de maracujá + Orquídea + Baunilha</p>
-    <div className='preco-btn'>
-    <p className='preco'>R$419,99</p>
-    <a href="#" className="btn"><i class="bi bi-plus-square"></i></a>
-    </div>
-  </div>
-</div>
+    <section className="banner4">
+  <div className="destaques-container">
+    <div className="destaques-cabecalho">
+      <div className="destaques-titulo-area">
+        <div className="destaques-etiqueta">
+          <span className="destaques-linha"></span>
+          <span>DESTAQUES</span>
+        </div>
+
+        <h2>
+          Perfumes em <em>Destaque</em>
+        </h2>
+
+        <p>
+          Fragrâncias selecionadas por nossos especialistas.
+        </p>
+      </div>
+
+      <a href="/perfumes" className="destaques-ver-todos">
+        VER TODOS OS PERFUMES
+        <i className="bi bi-arrow-right"></i>
+      </a>
     </div>
 
-      <div className="col">
-      <div className="card" style={{width: '18rem'}}>
-        <img src="/Card2.0.3.png" className="card-img-top" alt="..." />
-        <div className="card-body">
-          <h5 className="card-title1">Lattafa</h5>
-          <h5 className="card-title">Fakhar Black</h5>
-          <p className="card-text">Maçã + Lavanda + Cedro</p>
-    <div className='preco-btn'>
-    <p className='preco'>R$219,00</p>
-    <a href="#" className="btn"><i class="bi bi-plus-square"></i></a>
-    </div>
+    <div className="destaques-grid">
+      <article className="destaques-card">
+        <div className="destaques-imagem">
+          <img
+            src="/Card2.0.1.png"
+            alt="Perfume Sabah Al Ward"
+          />
         </div>
-      </div>
+
+        <div className="destaques-conteudo">
+          <span className="destaques-marca">
+            Al Wataniah
+          </span>
+
+          <h3>Sabah Al Ward</h3>
+
+          <p className="destaques-notas">
+            Morango + Jasmim + Caramelo
+          </p>
+
+          <div className="destaques-rodape">
+            <strong>R$ 169,00</strong>
+          </div>
+        </div>
+      </article>
+
+      <article className="destaques-card">
+        <div className="destaques-imagem">
+          <img
+            src="/Card2.0.2.png"
+            alt="Perfume Atheeri"
+          />
+        </div>
+
+        <div className="destaques-conteudo">
+          <span className="destaques-marca">
+            Lattafa
+          </span>
+
+          <h3>Atheeri</h3>
+
+          <p className="destaques-notas">
+            Flor de maracujá + Orquídea + Baunilha
+          </p>
+
+          <div className="destaques-rodape">
+            <strong>R$ 419,99</strong>
+
+          </div>
+        </div>
+      </article>
+
+      <article className="destaques-card">
+        <div className="destaques-imagem">
+          <img
+            src="/Card2.0.3.png"
+            alt="Perfume Fakhar Black"
+          />
+        </div>
+
+        <div className="destaques-conteudo">
+          <span className="destaques-marca">
+            Lattafa
+          </span>
+
+          <h3>Fakhar Black</h3>
+
+          <p className="destaques-notas">
+            Maçã + Lavanda + Cedro
+          </p>
+
+          <div className="destaques-rodape">
+            <strong>R$ 219,00</strong>
+          </div>
+        </div>
+      </article>
     </div>
-    </div>
-    </div>
- </section>
+  </div>
+</section>
 
  <section className='banner5'>
   <div className='imagem'> 

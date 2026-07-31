@@ -1,0 +1,234 @@
+.page {
+  display: grid;
+  min-height: calc(100vh - 80px);
+  padding: 70px 20px;
+  place-items: center;
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(201, 161, 74, 0.08),
+      transparent 38%
+    ),
+    #0b0907;
+  color: #f4ede4;
+}
+
+.loginBox {
+  width: 100%;
+  max-width: 480px;
+  padding: 42px;
+  border: 1px solid rgba(201, 161, 74, 0.3);
+  background-color: #100e0c;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  color: #c9a14a;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+}
+
+.loginBox h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.7rem;
+  font-weight: 400;
+}
+
+.loginBox h1 em {
+  color: #c9a14a;
+  font-weight: 400;
+}
+
+.loginBox > p {
+  margin: 16px 0 30px;
+  color: #827b74;
+  line-height: 1.7;
+}
+
+.loginBox form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.loginBox label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #c9a14a;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.loginBox input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid rgba(201, 161, 74, 0.22);
+  outline: none;
+  background-color: #15120f;
+  color: #f2e9de;
+  font-size: 0.9rem;
+}
+
+.loginBox input:focus {
+  border-color: #c9a14a;
+}
+
+.loginBox form > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 50px;
+  margin-top: 8px;
+  border: 1px solid #c9a14a;
+  background-color: #c9a14a;
+  color: #17120e;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.loginBox form > button:hover {
+  background-color: transparent;
+  color: #c9a14a;
+}
+
+.loginBox > a {
+  display: block;
+  margin-top: 24px;
+  color: #827b74;
+  font-size: 0.75rem;
+  text-align: center;
+  text-decoration: none;
+}
+
+.loginBox > a:hover {
+  color: #c9a14a;
+}
+
+.error {
+  margin: 0;
+  padding: 12px;
+  border: 1px solid rgba(206, 80, 80, 0.35);
+  background-color: rgba(206, 80, 80, 0.08);
+  color: #e99595;
+  font-size: 0.76rem;
+}
+.actions {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.createAccountButton,
+.backButton {
+  width: 100%;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06rem;
+
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.createAccountButton {
+  border: 1px solid #c9a14a;
+  background-color: transparent;
+  color: #c9a14a;
+}
+
+.createAccountButton:hover {
+  background-color: #c9a14a;
+  color: #11100e;
+  transform: translateY(-2px);
+}
+
+.backButton {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: transparent;
+  color: #a9a39b;
+}
+
+.backButton:hover {
+  border-color: rgba(201, 161, 74, 0.55);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.createAccountButton i,
+.backButton i {
+  font-size: 1rem;
+}
+.passwordInput {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.passwordInput input {
+  width: 100%;
+  padding-right: 55px;
+}
+
+.eyeButton {
+  position: absolute;
+  right: 12px;
+
+  background: transparent;
+  border: none;
+
+  color: #c9a14a;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 1.1rem;
+}
+
+.eyeButton:hover {
+  color: #ffffff;
+}
+
+.eyeButton:focus {
+  outline: none;
+}
+@media (max-width: 500px) {
+  .createAccountButton,
+  .backButton {
+    min-height: 48px;
+    font-size: 0.75rem;
+  }
+}
+@media (max-width: 520px) {
+  .loginBox {
+    padding: 30px 22px;
+  }
+
+  .loginBox h1 {
+    font-size: 2.2rem;
+  }
+}

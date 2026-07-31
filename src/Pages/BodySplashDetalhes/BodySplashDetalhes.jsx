@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import styles from "./BodySplashDetalhes.module.css";
+import { useCart } from "../../Components/Context/CartContext";
 
 const formatPrice = (value) =>
   new Intl.NumberFormat("pt-BR", {
@@ -14,7 +15,7 @@ export default function BodySplashDetalhes() {
   const { id } = useParams();
   const location = useLocation();
   const navigate = useNavigate();
-
+const { addToCart } = useCart();
   const [activeTab, setActiveTab] = useState("profile");
   const [quantity, setQuantity] = useState(1);
   const [bodysplash, setBodysplash] = useState(
@@ -50,14 +51,27 @@ export default function BodySplashDetalhes() {
     return bodysplash.price * quantity;
   }, [bodysplash, quantity]);
 
-  const handleBuy = () => {
-    if (!bodysplash) return;
+  const handleAddToCart = () => {
+  if (!bodysplash || bodysplash.price === null) {
+    return;
+  }
 
-    const message = `Olá! Tenho interesse no body splash ${bodysplash.name}, quantidade: ${quantity}.`;
-    const whatsappUrl = `https://wa.me/55SEUNUMERO?text=${encodeURIComponent(message)}`;
+  addToCart(
+    {
+      cartId: `bodysplash-${bodysplash.id}`,
+      id: bodysplash.id,
+      name: bodysplash.name,
+      brand: bodysplash.brand,
+      category: "Body Splash",
+      size: bodysplash.size,
+      price: bodysplash.price,
+      image: bodysplash.image,
+    },
+    quantity
+  );
 
-    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
-  };
+  navigate("/carrinho");
+};
 
   if (!bodysplash) {
     return (
@@ -173,16 +187,46 @@ const seasons = bodysplash.season || [];
             </div>
 
             <div className={styles.purchaseArea}>
-              
+  <div
+    className={styles.quantitySelector}
+    aria-label="Selecionar quantidade"
+  >
+    <button
+      type="button"
+      onClick={() =>
+        setQuantity((current) =>
+          Math.max(1, current - 1)
+        )
+      }
+      disabled={quantity === 1}
+      aria-label="Diminuir quantidade"
+    >
+      −
+    </button>
 
-              <button
-                type="button"
-                className={styles.buyButton}
-                onClick={handleBuy}
-              >
-                ADICIONAR AO CARRINHO
-              </button>
-            </div>
+    <span>{quantity}</span>
+
+    <button
+      type="button"
+      onClick={() =>
+        setQuantity((current) => current + 1)
+      }
+      aria-label="Aumentar quantidade"
+    >
+      +
+    </button>
+  </div>
+
+  <button
+    type="button"
+    className={styles.buyButton}
+    onClick={handleAddToCart}
+    disabled={bodysplash.price === null}
+  >
+    <i className="bi bi-bag-plus" />
+    ADICIONAR AO CARRINHO
+  </button>
+</div>
 
             {totalPrice !== null && quantity > 1 && (
               <p className={styles.total}>

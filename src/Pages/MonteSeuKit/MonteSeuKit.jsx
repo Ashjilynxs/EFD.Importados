@@ -12,12 +12,12 @@ const steps = [
 const boxes = [
   {
     id: 1,
-    name: "Elite Black & Gold",
+    name: "Black & Gold",
     description:
       "Embalagem rígida preta com acabamento dourado e fechamento sofisticado.",
     price: 0,
     image: "/box-black-gold.png",
-    label: "INCLUSA",
+    label: null,
   },
   {
     id: 2,
@@ -34,49 +34,153 @@ const perfumes = [
     id: 1,
     name: "Fakhar Black",
     gender: "Masculino",
-    description: "Perfume masculino aromático, elegante e sofisticado.",
-    price: 199.9,
-    image: "/fakhar-black.png",
+    description: "Oriental Amadeirado",
+    price: 219,
+    image: "/fakharK.png",
   },
   {
     id: 2,
     name: "Hawas Black",
     gender: "Masculino",
-    description: "Fragrância masculina intensa, moderna e marcante.",
-    price: 249.9,
-    image: "/hawas-black.png",
+    description: "Aromático Frutado",
+    price: 229.5,
+    image: "/hawasblackK.png",
   },
   {
     id: 3,
     name: "Legacy Intense",
     gender: "Masculino",
-    description: "Perfume masculino elegante, intenso e envolvente.",
-    price: 189.9,
-    image: "/legacy-intense.png",
+    description: "Aromática Amadeirada Especiada",
+    price: 180,
+    image: "/legacyintenseK.png",
   },
   {
     id: 4,
-    name: "Yara",
+    name: "Sabah Al Ward",
     gender: "Feminino",
-    description: "Perfume feminino doce, delicado e envolvente.",
-    price: 189.9,
-    image: "/yara.png",
+    description: "Âmbar Floral",
+    price: 169,
+    image: "/sabahK.png",
   },
   {
     id: 5,
     name: "Atheeri",
     gender: "Feminino",
-    description: "Fragrância feminina floral, suave e sofisticada.",
-    price: 199.9,
-    image: "/atheeri.png",
+    description: "Oriental Floral",
+    price: 419.99,
+    image: "/atheeriK.png",
   },
   {
     id: 6,
+    name: "Secret Lovers",
+    gender: "Feminino",
+    description: "Oriental Frutado",
+    price: 189,
+    image: "/secretloversK.png",
+  },
+   {
+    id: 7,
+    name: "Invoke",
+    gender: "Feminino",
+    description: "Amadeirado Floral",
+    price: 180,
+    image: "/invokeK.png",
+  },
+   {
+    id: 8,
+    name: "Sabah Al Ward Sugar",
+    gender: "Feminino",
+    description: "Oriental Floral",
+    price: 169,
+    image: "/sugarK.png",
+  },
+   {
+    id: 9,
     name: "Cassandra Rose",
     gender: "Feminino",
-    description: "Perfume feminino floral, romântico e delicado.",
-    price: 179.9,
-    image: "/cassandra-rose.png",
+    description: "Floral Frutado",
+    price: 127,
+    image: "/cassandraK.png",
+  },
+   {
+    id: 10,
+    name: "Yara Collection",
+    gender: "Feminino",
+    description: "Floral Frutal Gourmand",
+    price: 162.25,
+    image: "/mini yaraK.png",
+  },
+   {
+    id: 11,
+    name: "My Yara Collection",
+    gender: "Feminino",
+    description: "Floral Frutal Gourmand",
+    price: 275,
+    image: "/kit yara K.png",
+  },
+   {
+    id: 12,
+    name: "24K Nude Rose",
+    gender: "Feminino",
+    description: "Floral",
+    price: 140,
+    image: "/nuderoseK.png",
+  },
+   {
+    id: 13,
+    name: "24K Pure Gold",
+    gender: "Feminino",
+    description: "Floral Frutal Gourmand",
+    price: 140,
+    image: "/puregoldK.png",
+  },
+   {
+    id: 14,
+    name: "Haramain Freya",
+    gender: "Feminino",
+    description: "Floral Almiscarada",
+    price: 299,
+    image: "/freyaK.png",
+  },
+  {
+    id: 15,
+    name: "Me",
+    gender: "Masculino",
+    description: "Floral Frutal Gourmand",
+    price: 180,
+    image: "/meK.png",
+  },
+   {
+    id: 16,
+    name: "Symphony Notte",
+    gender: "Unissex",
+    description: "Oriental Baunilha",
+    price: 180,
+    image: "/symphonyK.png",
+  },
+  {
+    id: 17,
+    name: "Amber Oud Gold Edition",
+    gender: "Unissex",
+    description: "Oriental Baunilha",
+    price: 361.5,
+    image: "/amberK.png",
+  },
+  {
+    id: 18,
+    name: "Haramain Leif",
+    gender: "Unissex",
+    description: "Oriental Amadeirada",
+    price: 299,
+    image: "/leifK.png",
+  },
+  {
+    id: 19,
+    name: "Haramain Olaf",
+    gender: "Unissex",
+    description: "Oriental Amadeirada Fresca",
+    price: 299,
+    image: "/olafK.png",
   },
 ];
 
@@ -87,7 +191,7 @@ const careProducts = [
     category: "Body Splash",
     description: "Body splash doce, cremoso e envolvente.",
     price: 100,
-    image: "/barevanillaB.png",
+    image: "/vanillaK.png",
   },
   {
     id: 2,
@@ -95,7 +199,7 @@ const careProducts = [
     category: "Body Splash",
     description: "Body splash floral frutado, leve e romântico.",
     price: 100,
-    image: "/lovespell.png",
+    image: "/spellK.png",
   },
   {
     id: 3,
@@ -103,63 +207,39 @@ const careProducts = [
     category: "Body Splash",
     description: "Body splash floral sofisticado e marcante.",
     price: 100,
-    image: "/midnightbloom.png",
-  },
-  {
-    id: 4,
-    name: "Radiant Aura",
-    category: "Body Splash",
-    description: "Body splash floral, leve e luminoso.",
-    price: 89.9,
-    image: "/radiant-aura.png",
+    image: "/bloomK.png",
   },
   {
     id: 5,
     name: "Creme Corporal Yara",
     category: "Creme",
     description: "Creme corporal hidratante e delicadamente perfumado.",
-    price: 79.9,
-    image: "/creme-yara.png",
+    price: 168,
+    image: "/yaraK.png",
   },
   {
     id: 6,
     name: "Creme Corporal Asad",
     category: "Creme",
     description: "Creme corporal masculino com fragrância intensa.",
-    price: 79.9,
-    image: "/creme-asad.png",
+    price: 164.17,
+    image: "/asadK.png",
   },
-  {
-    id: 7,
-    name: "Honey Dream",
-    category: "Creme",
-    description: "Loção corporal com aroma doce e confortável.",
-    price: 69.9,
-    image: "/honey-dream.png",
-  },
-  {
+{
     id: 8,
     name: "Velvet Dream",
     category: "Creme",
     description: "Loção corporal perfumada, macia e envolvente.",
-    price: 69.9,
-    image: "/velvet-dream.png",
+    price: 65.67,
+    image: "/velvetK.png",
   },
   {
     id: 9,
     name: "Angel Dream",
     category: "Creme",
     description: "Loção corporal delicada com fragrância feminina.",
-    price: 69.9,
-    image: "/angel-dream.png",
-  },
-  {
-    id: 10,
-    name: "Luxury Shimmer Aries",
-    category: "Creme",
-    description: "Loção corporal hidratante com brilho delicado.",
-    price: 79.9,
-    image: "/luxury-shimmer-aries.png",
+    price: 65.67,
+    image: "/angelk.png",
   },
 ];
 
@@ -586,7 +666,7 @@ const addToCart = () => {
           </header>
 
           <div className={styles.productTabs}>
-            {["Feminino", "Masculino"].map((gender) => (
+            {["Feminino", "Masculino", "Unissex"].map((gender) => (
               <button
                 key={gender}
                 type="button"
@@ -598,16 +678,22 @@ const addToCart = () => {
                 onClick={() => setPerfumeGender(gender)}
               >
                 <i
-                  className={`bi ${
-                    gender === "Feminino"
-                      ? "bi-gender-female"
-                      : "bi-gender-male"
-                  }`}
-                />
+  className={`bi ${
+    gender === "Feminino"
+      ? "bi-gender-female"
+      : gender === "Masculino"
+      ? "bi-gender-male"
+      : "bi-stars"
+  }`}
+/>
 
-                {gender === "Feminino"
-                  ? "PERFUMES FEMININOS"
-                  : "PERFUMES MASCULINOS"}
+                {
+  gender === "Feminino"
+    ? "PERFUMES FEMININOS"
+    : gender === "Masculino"
+    ? "PERFUMES MASCULINOS"
+    : "PERFUMES UNISSEX"
+}
               </button>
             ))}
           </div>

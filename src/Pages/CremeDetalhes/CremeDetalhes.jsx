@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useCart } from "../../Components/Context/CartContext";
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import styles from "./CremeDetalhes.module.css";
 
@@ -14,6 +15,7 @@ export default function CremeDetalhes() {
   const { id } = useParams();
   const location = useLocation();
   const navigate = useNavigate();
+  const { addToCart } = useCart();
   const [quantity, setQuantity] = useState(1);
   const [activeTab, setActiveTab] = useState("description");
   const [creme, setCreme] = useState(
@@ -48,15 +50,27 @@ export default function CremeDetalhes() {
     setQuantity((current) => current + 1);
   };
 
-  const handleBuy = () => {
-    const message = `Olá! Tenho interesse no produto ${creme.name}, quantidade: ${quantity}.`;
+ const handleAddToCart = () => {
+  if (!creme || creme.price === null) {
+    return;
+  }
 
-    const whatsappUrl = `https://wa.me/55SEUNUMERO?text=${encodeURIComponent(
-      message
-    )}`;
+  addToCart(
+    {
+      cartId: `creme-${creme.id}`,
+      id: creme.id,
+      name: creme.name,
+      brand: creme.brand,
+      category: "Creme",
+      size: creme.size,
+      price: creme.price,
+      image: creme.image,
+    },
+    quantity
+  );
 
-    window.open(whatsappUrl, "_blank");
-  };
+  navigate("/carrinho");
+};
 
   if (!creme) {
     return (
@@ -160,15 +174,40 @@ export default function CremeDetalhes() {
             </div>
 
             <div className={styles.purchaseArea}>
+  <div
+    className={styles.quantitySelector}
+    aria-label="Selecionar quantidade"
+  >
+    <button
+      type="button"
+      onClick={decreaseQuantity}
+      disabled={quantity === 1}
+      aria-label="Diminuir quantidade"
+    >
+      −
+    </button>
 
-              <button
-                type="button"
-                className={styles.buyButton}
-                onClick={handleBuy}
-              >
-                ADICIONAR AO CARRINHO
-              </button>
-            </div>
+    <span>{quantity}</span>
+
+    <button
+      type="button"
+      onClick={increaseQuantity}
+      aria-label="Aumentar quantidade"
+    >
+      +
+    </button>
+  </div>
+
+  <button
+    type="button"
+    className={styles.buyButton}
+    onClick={handleAddToCart}
+    disabled={creme.price === null}
+  >
+    <i className="bi bi-bag-plus" />
+    ADICIONAR AO CARRINHO
+  </button>
+</div>
 
             {totalPrice !== null && quantity > 1 && (
               <p className={styles.total}>

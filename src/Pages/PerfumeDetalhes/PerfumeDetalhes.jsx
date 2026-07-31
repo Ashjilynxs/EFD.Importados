@@ -1,4 +1,11 @@
-import { useLocation, Link } from "react-router-dom";
+import { useState } from "react";
+import {
+  useLocation,
+  useNavigate,
+  Link,
+} from "react-router-dom";
+
+import { useCart } from "../../Components/Context/CartContext";
 import styles from "./PerfumeDetalhes.module.css";
 
 const formatPrice = (value) =>
@@ -9,7 +16,10 @@ const formatPrice = (value) =>
 
 export default function PerfumeDetalhes() {
   const location = useLocation();
+const navigate = useNavigate();
+const { addToCart } = useCart();
 
+const [quantity, setQuantity] = useState(1);
   const perfumeFromLink = location.state?.perfume;
 
   const perfumeFromStorage = JSON.parse(
@@ -18,7 +28,35 @@ export default function PerfumeDetalhes() {
 
   const perfume =
     perfumeFromLink || perfumeFromStorage;
+const decreaseQuantity = () => {
+  setQuantity((current) => Math.max(1, current - 1));
+};
 
+const increaseQuantity = () => {
+  setQuantity((current) => current + 1);
+};
+
+const handleAddToCart = () => {
+  if (!perfume || perfume.price === null) {
+    return;
+  }
+
+  addToCart(
+    {
+      cartId: `perfume-${perfume.id}`,
+      id: perfume.id,
+      name: perfume.name,
+      brand: perfume.brand,
+      category: "Perfume",
+      size: perfume.size,
+      price: perfume.price,
+      image: perfume.image,
+    },
+    quantity
+  );
+
+  navigate("/carrinho");
+};
   if (!perfume) {
     return (
       <main className={styles.notFound}>
@@ -101,12 +139,53 @@ export default function PerfumeDetalhes() {
                 </button>
               </div>
 
-              <button
-                type="button"
-                className={styles.cartButton}
-              >
-                Adicionar ao carrinho
-              </button>
+              <div className={styles.purchaseArea}>
+  <div
+    className={styles.quantitySelector}
+    aria-label="Selecionar quantidade"
+  >
+    <button
+      type="button"
+      onClick={decreaseQuantity}
+      disabled={quantity === 1}
+      aria-label="Diminuir quantidade"
+    >
+      −
+    </button>
+
+    <span>{quantity}</span>
+
+    <button
+      type="button"
+      onClick={increaseQuantity}
+      aria-label="Aumentar quantidade"
+    >
+      +
+    </button>
+  </div>
+
+  <button
+    type="button"
+    className={styles.cartButton}
+    onClick={handleAddToCart}
+    disabled={perfume.price === null}
+  >
+    <i className="bi bi-bag-plus" />
+
+    {perfume.price === null
+      ? "PRODUTO INDISPONÍVEL"
+      : "ADICIONAR AO CARRINHO"}
+  </button>
+</div>
+
+{perfume.price !== null && quantity > 1 && (
+  <p className={styles.totalPrice}>
+    Total:{" "}
+    <strong>
+      {formatPrice(perfume.price * quantity)}
+    </strong>
+  </p>
+)}
             </div>
           </div>
         </div>

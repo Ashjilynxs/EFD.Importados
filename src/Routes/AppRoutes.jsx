@@ -1,5 +1,5 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-
+import { Routes, Route } from "react-router-dom";
+import ProtectedRoute from "../Components/ProtectedRote/ProtectedRote";
 import Inicial from "../Pages/Inicial/Inicial";
 import Sobre_nos from "../Pages/Sobre nós/Sobre_nos";
 import Footer from "../Components/Footer/Footer";
@@ -13,10 +13,14 @@ import BodySplash from "../Pages/BodySplash/BodySplash";
 import BodySplashDetalhes from "../Pages/BodySplashDetalhes/BodySplashDetalhes";
 import Kits from "../Pages/Kits/Kits";
 import MonteSeuKit from "../Pages/MonteSeuKit/MonteSeuKit";
+import Login from "../Pages/Login/Login";
+import Carrinho from "../Pages/Carrinho/Carrinho";
+import CriarConta from "../Pages/CriarConta/CriarConta";
+import KitsDetalhes from "../Pages/KitsDetalhes/KitsDetalhes";
 
 function AppRoutes() {
   return (
-    <BrowserRouter>
+    <>
       <RolarParaCima />
 
       <NavBar />
@@ -37,11 +41,25 @@ function AppRoutes() {
          <Route path="/bodysplash" element={<BodySplash />}/>
           <Route path="/bodysplash/:id" element={<BodySplashDetalhes />}/>
 <Route path="/kits" element={<Kits />}/>
-          <Route path="/monteseukit" element={<MonteSeuKit/>}/>
+          <Route path="/monteseukit" element={<MonteSeuKit />}/>
+          <Route path="/login" element={<Login />}/>
+          <Route
+  path="/carrinho"
+  element={
+    <ProtectedRoute>
+      <Carrinho />
+    </ProtectedRoute>
+  }
+/>
+<Route
+          path="/kits/:id"
+          element={<KitsDetalhes />}
+        />
+<Route path="/criarconta" element={<CriarConta />}/>
       </Routes>
 
       <Footer />
-    </BrowserRouter>
+    </>
   );
 }
 

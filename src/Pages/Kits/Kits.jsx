@@ -5,115 +5,84 @@ import styles from "./Kits.module.css";
 const kits = [
   {
     id: 1,
-    name: "Kit Royal Gold",
-    category: "Masculino",
-    type: "Kit Presente",
-    description: "Perfume, body splash e creme corporal.",
-    price: 249.9,
-    oldPrice: null,
-    image: "/kit-royal-gold.png",
-    badge: "MAIS VENDIDO",
-    items: 3,
-  },
-  {
-    id: 2,
     name: "Kit Radiant Aura",
     category: "Feminino",
     type: "Kit Presente",
-    description: "Body splash e loção corporal.",
-    price: 159.9,
-    oldPrice: 189.9,
-    image: "/kit-radiant-aura.png",
-    badge: "NOVIDADE",
+    quickdescription: "Body splash e creme corporal.",
+    price: 110,
+    oldPrice: null,
+    image: "/radiantauraK.png",
+    description: `
+O Kit Radiant Aura foi desenvolvido para proporcionar uma experiência completa de cuidado e perfumação da pele. A combinação do Body Splash com a Loção Corporal oferece hidratação prolongada enquanto deixa uma fragrância delicada e envolvente ao longo do dia.
+
+Sua fórmula enriquecida com Niacinamida auxilia na hidratação da pele, proporcionando toque macio e sensação de conforto. A loção corporal complementa o body splash, intensificando a fragrância e aumentando sua fixação.
+
+Ideal para uso diário ou para presentear alguém especial, o Kit Radiant Aura une elegância, sofisticação e excelente custo-benefício em uma embalagem exclusiva da Stella Dustin.
+`,
+    badge: null,
+    availability: "Em estoque",
+    items: 2,
+  },
+  {
+    id: 2,
+    name: "Kit Aries Shimmer",
+    category: "Feminino",
+    type: "Kit Presente",
+    quickdescription: "Body splash e creme corporal.",
+    price: 110,
+    oldPrice: null,
+    description: `
+O Kit Aries Shimmer foi criado para mulheres que gostam de destacar sua personalidade com brilho e sofisticação.
+
+A Loção Corporal Shimmer hidrata profundamente enquanto deixa partículas luminosas delicadas sobre a pele. O Body Splash complementa a experiência com uma fragrância elegante que acompanha você durante todo o dia.
+
+Uma combinação perfeita para ocasiões especiais ou para quem deseja adicionar um toque de glamour à rotina diária de cuidados.
+`,
+    image: "/ariesK.png",
+    badge: null,
     items: 2,
     availability: "Em estoque",
   },
   {
     id: 3,
-    name: "Kit Golden Elegance",
-    category: "Masculino",
+    name: "Kit Honey Dream",
+    category: "Feminino",
     type: "Kit Presente",
-    description: "Perfume e hidratante corporal.",
-    price: 219.9,
-    image: "/kit-golden-elegance.png",
-    badge: "PREMIUM",
+    quickdescription: "Perfume e creme corporal.",
+    price: 110,
+    image: "/honeydreamK.png",
+    description: `
+O Kit Honey Dream combina uma fragrância marcante e sofisticada com hidratação intensa para a pele. O Body Splash perfuma suavemente, enquanto a Loção Corporal ajuda a manter a pele hidratada, macia e delicadamente perfumada por muito mais tempo.
+
+Sua fragrância adocicada e envolvente torna este kit perfeito para quem busca elegância e feminilidade em qualquer ocasião.
+
+Além da excelente apresentação, é uma ótima opção para presentear ou transformar sua rotina de autocuidado em um momento ainda mais especial.
+`,
+    badge: null,
     items: 2,
     availability: "Em estoque",
   },
   {
     id: 4,
-    name: "Kit Floral Encanto",
+    name: "Kit Vanilla Dream",
     category: "Feminino",
     type: "Kit Presente",
-    description: "Perfume, body splash e creme.",
-    price: 199.9,
-    oldPrice: 229.9,
-    image: "/kit-floral-encanto.png",
-    badge: "OFERTA",
-    items: 3,
-    availability: "Em estoque",
-  },
-  {
-    id: 5,
-    name: "Kit Essência Árabe",
-    category: "Masculino",
-    type: "Kit Presente",
-    description: "Perfume árabe e body splash.",
-    price: 189.9,
-    image: "/kit-essencia-arabe.png",
-    items: 2,
-    availability: "Em estoque",
-  },
-  {
-    id: 6,
-    name: "Kit Love Spell",
-    category: "Feminino",
-    type: "Kit Presente",
-    description: "Body splash e creme perfumado.",
-    price: 179.9,
-    image: "/kit-love-spell.png",
-    badge: "VICTORIA'S SECRET",
-    items: 2,
-    availability: "Em estoque",
-  },
-  {
-    id: 7,
-    name: "Kit Bare Vanilla",
-    category: "Feminino",
-    type: "Kit Presente",
-    description: "Body splash e hidratante corporal.",
-    price: 179.9,
-    image: "/kit-bare-vanilla.png",
-    items: 2,
-    availability: "Em estoque",
-  },
-  {
-    id: 8,
-    name: "Kit Midnight Bloom",
-    category: "Feminino",
-    type: "Kit Presente",
-    description: "Body splash e creme corporal.",
-    price: 179.9,
-    image: "/kit-midnight-bloom.png",
-    badge: "ELEGANTE",
-    items: 2,
-    availability: "Em estoque",
-  },
-  {
-    id: 9,
-    name: "Kit Yara Collection",
-    category: "Feminino",
-    type: "Kit Presente",
-    description: "Perfumes e creme corporal Yara.",
-    price: 299.9,
-    oldPrice: 349.9,
-    image: "/kit-yara-collection.png",
-    badge: "EXCLUSIVO",
-    items: 4,
-    availability: "Em estoque",
-  },
-];
+    quickdescription: "Body splash e creme corporal.",
+    price: 110,
+    oldPrice: null,
+    description: `
+O Kit Vanilla Dream reúne o Body Splash e a Loção Corporal em uma combinação elegante inspirada nas notas suaves e aconchegantes da baunilha.
 
+A loção corporal proporciona hidratação diária, enquanto o body splash deixa uma fragrância delicada e confortável na pele, criando uma sensação prolongada de frescor e bem-estar.
+
+Perfeito para quem aprecia perfumes suaves, sofisticados e ideais para qualquer momento do dia.
+`,
+    image: "/vanilladreamK.png",
+    badge: null,
+    items: 2,
+    availability: "Em estoque",
+  },
+]
 const benefits = [
   {
     icon: "bi-gift",
@@ -129,11 +98,6 @@ const benefits = [
     icon: "bi-box-seam",
     title: "Embalagem especial",
     text: "Apresentação elegante e pronta para presentear.",
-  },
-  {
-    icon: "bi-shield-check",
-    title: "Compra segura",
-    text: "Produtos selecionados com qualidade e procedência.",
   },
 ];
 
@@ -186,7 +150,7 @@ function KitCard({ kit }) {
 
           <h3>{kit.name}</h3>
 
-          <p>{kit.description}</p>
+          <p>{kit.quickdescription}</p>
 
           <div className={styles.availability}>
             <span />
@@ -409,10 +373,6 @@ export default function Kits() {
 
                   <div>
                     <strong>Escolha os Produtos</strong>
-                    <p>
-                      Selecione de 2 a 6 itens do nosso catálogo
-                      completo.
-                    </p>
                   </div>
                 </div>
 
@@ -421,10 +381,6 @@ export default function Kits() {
 
                   <div>
                     <strong>Personalize a Embalagem</strong>
-                    <p>
-                      Escolha a cor, a fita e adicione uma mensagem
-                      personalizada.
-                    </p>
                   </div>
                 </div>
 
@@ -433,10 +389,6 @@ export default function Kits() {
 
                   <div>
                     <strong>Receba com Desconto</strong>
-                    <p>
-                      Ganhe até 20% de desconto automaticamente
-                      no kit.
-                    </p>
                   </div>
                 </div>
               </div>
@@ -452,7 +404,7 @@ export default function Kits() {
 
             <div className={styles.customImage}>
               <img
-                src="/kit-personalizado.png"
+                src="/monteseukit.png"
                 alt="Produtos para montagem de kit personalizado"
                 onError={(event) => {
                   event.currentTarget.src =
