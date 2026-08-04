@@ -6,7 +6,7 @@ import {
   useState,
 } from "react";
 
-import { supabase } from "../../lib/supabase";
+import { supabase } from "../../Lib/supabase";
 
 const AuthContext = createContext(null);
 
