@@ -12,11 +12,11 @@ const steps = [
 const boxes = [
   {
     id: 1,
-    name: "Black & Gold",
+    name: "Caixa de presente Black Gold",
     description:
-      "Embalagem rígida preta com acabamento dourado e fechamento sofisticado.",
-    price: 0,
-    image: "/box-black-gold.png",
+      "Caixa presente com acabamento elegante e laço de cetim.",
+    price: 20,
+    image: "/caixa-preto-dourado.png",
     label: null,
   },
   {
@@ -993,7 +993,7 @@ const addToCart = () => {
 
             <aside className={styles.summary}>
               <h2>
-                Seu <em>Ritual</em>
+                Seu <em>Kit</em>
               </h2>
 
               <div className={styles.summaryBox}>
