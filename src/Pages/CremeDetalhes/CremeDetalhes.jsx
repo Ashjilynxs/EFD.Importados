@@ -51,9 +51,14 @@ export default function CremeDetalhes() {
   };
 
  const handleAddToCart = () => {
-  if (!creme || creme.price === null) {
-    return;
-  }
+  if (
+  !creme ||
+  creme.price === null ||
+  !creme.inStock
+) {
+  return;
+}
+
 
   addToCart(
     {
@@ -137,6 +142,19 @@ export default function CremeDetalhes() {
             <span className={styles.brand}>
               {creme.brand}
             </span>
+            <div
+  className={`${styles.stockStatus} ${
+    creme.inStock
+      ? styles.inStock
+      : styles.outOfStock
+  }`}
+>
+  <span className={styles.stockDot}></span>
+
+  {creme.inStock
+    ? "EM ESTOQUE"
+    : "ESGOTADO"}
+</div>
 
             <h1>{creme.name}</h1>
 
@@ -198,15 +216,23 @@ export default function CremeDetalhes() {
     </button>
   </div>
 
-  <button
-    type="button"
-    className={styles.buyButton}
-    onClick={handleAddToCart}
-    disabled={creme.price === null}
-  >
-    <i className="bi bi-bag-plus" />
-    ADICIONAR AO CARRINHO
-  </button>
+ <button
+  type="button"
+  className={styles.cartButton}
+  onClick={handleAddToCart}
+  disabled={
+    creme.price === null ||
+    !creme.inStock
+  }
+>
+  <i className="bi bi-bag-plus" />
+
+  {!creme.inStock
+    ? "PRODUTO ESGOTADO"
+    : creme.price === null
+    ? "PRODUTO INDISPONÍVEL"
+    : "ADICIONAR AO CARRINHO"}
+</button>
 </div>
 
             {totalPrice !== null && quantity > 1 && (

@@ -84,8 +84,13 @@ const [ActiveTab, SetActiveTab] = useState("quickdescription");
   };
 
   const totalPrice = useMemo(() => {
-    if (!kit || kit.price === null) {
-      return null;
+    if (
+  !kit ||
+kit.price === null ||
+  !kit.inStock
+) {
+  return;
+
     }
 
     return Number(kit.price) * quantity;
@@ -196,6 +201,19 @@ const [ActiveTab, SetActiveTab] = useState("quickdescription");
             <span className={styles.brand}>
               {kit.brand || "EFD Importados"}
             </span>
+            <div
+  className={`${styles.stockStatus} ${
+    kit.inStock
+      ? styles.inStock
+      : styles.outOfStock
+  }`}
+>
+  <span className={styles.stockDot}></span>
+
+  {kit.inStock
+    ? "EM ESTOQUE"
+    : "ESGOTADO"}
+</div>
 
             <h1>{kit.name}</h1>
 
@@ -288,17 +306,22 @@ const [ActiveTab, SetActiveTab] = useState("quickdescription");
               </div>
 
               <button
-                type="button"
-                className={styles.buyButton}
-                onClick={handleAddToCart}
-                disabled={kit.price === null}
-              >
-                <i className="bi bi-bag-plus" />
+  type="button"
+  className={styles.cartButton}
+  onClick={handleAddToCart}
+  disabled={
+    kit.price === null ||
+    !kit.inStock
+  }
+>
+  <i className="bi bi-bag-plus" />
 
-                {kit.price === null
-                  ? "PRODUTO INDISPONÍVEL"
-                  : "ADICIONAR AO CARRINHO"}
-              </button>
+  {!kit.inStock
+    ? "PRODUTO ESGOTADO"
+    : kit.price === null
+    ? "PRODUTO INDISPONÍVEL"
+    : "ADICIONAR AO CARRINHO"}
+</button>
             </div>
 
             {totalPrice !== null &&

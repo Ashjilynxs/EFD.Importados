@@ -37,9 +37,13 @@ const increaseQuantity = () => {
 };
 
 const handleAddToCart = () => {
-  if (!perfume || perfume.price === null) {
-    return;
-  }
+  if (
+  !perfume ||
+  perfume.price === null ||
+  !perfume.inStock
+) {
+  return;
+}
 
   addToCart(
     {
@@ -98,6 +102,19 @@ const handleAddToCart = () => {
               <span className={styles.brand}>
                 {perfume.brand}
               </span>
+              <div
+  className={`${styles.stockStatus} ${
+    perfume.inStock
+      ? styles.inStock
+      : styles.outOfStock
+  }`}
+>
+  <span className={styles.stockDot}></span>
+
+  {perfume.inStock
+    ? "EM ESTOQUE"
+    : "ESGOTADO"}
+</div>
 
               <h1>{perfume.name}</h1>
 
@@ -165,17 +182,22 @@ const handleAddToCart = () => {
   </div>
 
   <button
-    type="button"
-    className={styles.cartButton}
-    onClick={handleAddToCart}
-    disabled={perfume.price === null}
-  >
-    <i className="bi bi-bag-plus" />
+  type="button"
+  className={styles.cartButton}
+  onClick={handleAddToCart}
+  disabled={
+    perfume.price === null ||
+    !perfume.inStock
+  }
+>
+  <i className="bi bi-bag-plus" />
 
-    {perfume.price === null
-      ? "PRODUTO INDISPONÍVEL"
-      : "ADICIONAR AO CARRINHO"}
-  </button>
+  {!perfume.inStock
+    ? "PRODUTO ESGOTADO"
+    : perfume.price === null
+    ? "PRODUTO INDISPONÍVEL"
+    : "ADICIONAR AO CARRINHO"}
+</button>
 </div>
 
 {perfume.price !== null && quantity > 1 && (

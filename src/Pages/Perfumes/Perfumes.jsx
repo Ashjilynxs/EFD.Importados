@@ -15,7 +15,7 @@ const perfumes = [
     oldPrice: null,
     image: "/atheeri.png",
     badge: "MAIS VENDIDO",
-
+    inStock: true,
     description: `O Atheeri, da Lattafa, é uma fragrância feminina que combina delicadeza, elegância e sofisticação em uma composição envolvente e moderna. Criado para mulheres que apreciam perfumes refinados, oferece uma assinatura olfativa que equilibra notas florais, frutadas e cremosas, proporcionando uma experiência marcante e inesquecível.
 
 Sua abertura luminosa desperta os sentidos e evolui para um coração floral delicado, enquanto a base quente e aveludada garante excelente fixação e uma projeção equilibrada. O resultado é uma fragrância feminina, sofisticada e versátil, perfeita para quem deseja transmitir charme, confiança e personalidade.
@@ -44,6 +44,7 @@ origin: "Emirados Arabes Unidos",
     price: 169,
     oldPrice: null,
     image: "/sabah.png",
+    inStock: true,
     badge: "DESTAQUE",
 
     description: `O Sabah Al Ward, da Al Wataniah, é uma fragrância feminina que traduz elegância, delicadeza e sofisticação em uma composição floral envolvente. Inspirado na beleza das flores e na feminilidade contemporânea, oferece uma assinatura olfativa refinada que combina frescor, romantismo e um toque de sensualidade.
@@ -75,6 +76,7 @@ origin: "Emirados Arabes Unidos",
     oldPrice: null,
     image: "/secret.png",
     badge: "MAIS VENDIDO",
+    inStock: true,
 
     description: `O Secret Lovers, da Arqus, é uma fragrância feminina que combina delicadeza, sensualidade e sofisticação em uma composição moderna e envolvente. Desenvolvido para mulheres que desejam destacar sua personalidade com elegância, oferece uma assinatura olfativa marcante que transmite charme e feminilidade desde as primeiras notas.
 
@@ -105,6 +107,7 @@ Com excelente desempenho e acabamento refinado, o Secret Lovers destaca-se pela 
     oldPrice: null,
     image: "/invoke.png",
     badge: "NOVO",
+    inStock: false,
 
     description: `O Invoke, da Vûrv, é uma fragrância feminina que combina delicadeza, elegância e sofisticação em uma composição moderna e envolvente. Criado para mulheres que desejam transmitir confiança e feminilidade, oferece uma assinatura olfativa refinada que encanta desde as primeiras notas.
 
@@ -134,7 +137,8 @@ Com excelente desempenho e acabamento sofisticado, o Invoke destaca-se pela qual
     price: 180,
     oldPrice: null,
     image: "/symphony.png",
-    badge: "NOVO",
+    badge: null,
+    inStock: true,
     
     description: `O Symphony Notte, da L'Affair, é uma fragrância unissex que combina elegância, intensidade e sofisticação em uma composição envolvente e contemporânea. Desenvolvido para quem aprecia perfumes marcantes, oferece uma assinatura olfativa refinada que equilibra notas frutadas, florais e amadeiradas com perfeição.
 
@@ -165,6 +169,7 @@ Com excelente desempenho e um perfil olfativo inspirado na alta perfumaria, o Sy
     oldPrice: null,
     image: "/sugar.png",
     badge: "DESTAQUE",
+    inStock: true,
 
     description: `O Sabah Al Ward Sugar, da Al Wataniah, é uma fragrância feminina que encanta pela combinação irresistível de frutas vermelhas, flores delicadas e um fundo cremoso e adocicado. Sua composição moderna entrega uma experiência olfativa envolvente, unindo feminilidade, elegância e um toque gourmand na medida certa.
 
@@ -194,7 +199,8 @@ Com um perfil doce e refinado, o Sabah Al Ward Sugar tornou-se um dos destaques 
     price: 126.50,
     oldPrice: null,
     image: "/cassandra.png",
-    badge: "NOVO",
+    badge: null,
+    inStock: true,
 
      description:`O Cassandra Rose Intense, da Jeanne Arthes, é uma fragrância feminina que combina delicadeza, romantismo e sofisticação em uma composição floral envolvente. Inspirado na elegância das rosas, oferece uma assinatura olfativa refinada que transmite charme, feminilidade e personalidade desde as primeiras notas.
 
@@ -225,6 +231,7 @@ Com excelente desempenho e um perfil olfativo elegante, o Cassandra Rose Intense
     oldPrice: null,
     image: "/kit yara mini.png",
     badge: "DESTAQUE",
+    inStock: true,
 
     description: `O Yara Collection é um elegante kit com quatro fragrâncias femininas inspiradas na linha Yara, reunindo diferentes estilos olfativos em uma única coleção. Cada perfume oferece uma personalidade única, permitindo explorar desde aromas doces e cremosos até notas florais e frutadas, ideais para diferentes momentos e preferências.
 
@@ -253,6 +260,7 @@ Com excelente fixação e qualidade, o kit é perfeito para quem deseja conhecer
     oldPrice: null,
     image: "/kit yara.png",
     badge: "DESTAQUE",
+    inStock: true,
 
     description: `O My Yara Collection é um elegante kit com quatro fragrâncias femininas inspiradas na linha Yara, reunindo diferentes estilos olfativos em uma única coleção. Cada perfume oferece uma personalidade única, permitindo explorar desde aromas doces e cremosos até notas florais e frutadas, ideais para diferentes momentos e preferências.
 
@@ -280,7 +288,8 @@ Com excelente fixação e qualidade, o kit é perfeito para quem deseja conhecer
     price: 139.90,
     oldPrice: null,
     image: "/nudeRose.png",
-    badge: "NOVO",
+    badge: null,
+    inStock: true,
 
     description: `O 24K Nude Rose, da Lonkoom, é uma fragrância feminina que combina delicadeza, sofisticação e romantismo em uma composição elegante e envolvente. Inspirado na beleza das rosas e na feminilidade contemporânea, oferece uma assinatura olfativa refinada que destaca charme, leveza e personalidade.
 
@@ -311,6 +320,7 @@ Com excelente desempenho e um perfil olfativo inspirado na alta perfumaria, o 24
     oldPrice: null,
     image: "/pureGold.png",
     badge: "NOVO",
+    inStock: true,
 
      description: `O 24K Pure Gold, da Lonkoom, é uma fragrância feminina que traduz elegância, delicadeza e sofisticação em uma composição envolvente e luminosa. Desenvolvido para mulheres que apreciam perfumes marcantes e refinados, oferece uma assinatura olfativa que equilibra frescor, feminilidade e sensualidade.
 
@@ -341,6 +351,7 @@ Com excelente desempenho e um perfil olfativo inspirado na alta perfumaria, o 24
     oldPrice: null,
     image: "/amber oud.png",
     badge: "DESTAQUE",
+    inStock: true,
     description: `O Amber Oud Gold Edition, da Al Haramain, é uma fragrância unissex que combina frescor, elegância e sofisticação em uma composição marcante e envolvente. Reconhecido mundialmente pelo seu excelente desempenho, entrega uma assinatura olfativa moderna que equilibra notas frutadas vibrantes com um fundo quente e ambarado.
 
 Sua abertura fresca e luminosa evolui para um coração adocicado e refinado, enquanto as notas amadeiradas, almiscaradas e ambaradas da base proporcionam excelente fixação e uma projeção intensa. O resultado é uma fragrância luxuosa, versátil e inesquecível, ideal para quem busca exclusividade e alto desempenho.
@@ -370,6 +381,7 @@ Com qualidade excepcional e inspirado na alta perfumaria, o Amber Oud Gold Editi
     oldPrice: null,
     image: "/me.png",
     badge: "NOVO",
+    inStock: true,
 
     description: `O ME, da L'Affair, é uma fragrância masculina que combina sofisticação, frescor e intensidade em uma composição elegante e contemporânea. Desenvolvido para homens de personalidade marcante, oferece uma assinatura olfativa envolvente que transmite confiança e estilo em qualquer ocasião.
 
@@ -399,6 +411,8 @@ Com excelente desempenho e um perfil olfativo inspirado na alta perfumaria, o ME
     oldPrice: null,
     image: "/fakhar.png",
     badge: "MAIS VENDIDO",
+    inStock: true,
+
     
     description:
     `O Fakhar Black, da Lattafa, é uma fragrância masculina que combina notas cítricas vibrantes com especiarias refinadas e um fundo amadeirado envolvente. Inspirado em perfumes de luxo, entrega uma presença marcante, moderna e extremamente versátil.
@@ -427,6 +441,8 @@ Sua abertura fresca evolui para um coração aromático e especiado, finalizando
   oldPrice: null,
   image: "/hawas.png",
   badge: "NOVO",
+    inStock: true,
+
 
   description:
     `O Hawas Black, da Rasasi, é uma fragrância masculina intensa que combina frescor aromático com um fundo amadeirado sofisticado. Desenvolvido para homens que buscam elegância, presença e personalidade, entrega um equilíbrio perfeito entre modernidade e intensidade.
@@ -458,6 +474,8 @@ Com alto desempenho e assinatura olfativa envolvente, o Hawas Black tornou-se um
     oldPrice: null,
     image: "/legacy.png",
     badge: "NOVO",
+    inStock: true,
+
 
     description:
     `O Legacy Intense, da Vûrv, é uma fragrância masculina sofisticada que combina frescor, elegância e intensidade em uma composição moderna e marcante. Desenvolvido para homens confiantes e de personalidade forte, oferece uma assinatura olfativa refinada que se destaca em qualquer ocasião.
@@ -488,6 +506,8 @@ Com excelente desempenho e um perfil olfativo inspirado na perfumaria de luxo, o
     price: 299,
     oldPrice: null,
     image: "/freya.png",
+    inStock: true,
+
 
     description: `O Freya, da Al Haramain, é uma fragrância feminina que combina elegância, delicadeza e sofisticação em uma composição envolvente e contemporânea. Desenvolvido para mulheres que apreciam perfumes marcantes e refinados, oferece uma assinatura olfativa que equilibra frescor, feminilidade e sensualidade em perfeita harmonia.
 
@@ -517,6 +537,8 @@ Com a qualidade reconhecida da Al Haramain, o Freya destaca-se pelo excelente de
     price: 299,
     oldPrice: null,
     image: "/leif.png",
+    inStock: true,
+
 
     description: `O Letif, da Al Haramain, é uma fragrância unissex que combina sofisticação, elegância e modernidade em uma composição envolvente e marcante. Desenvolvido para quem aprecia perfumes refinados e versáteis, oferece uma assinatura olfativa equilibrada que une frescor, intensidade e personalidade.
 
@@ -546,6 +568,8 @@ Com a qualidade reconhecida da Al Haramain, o Letif destaca-se pelo excelente de
     price: 299,
     oldPrice: null,
     image: "/olaf.png",
+    inStock: true,
+
 
    description: `O Olaf, da Al Haramain, é uma fragrância unissex que combina elegância, sofisticação e modernidade em uma composição envolvente e refinada. Desenvolvido para quem aprecia perfumes marcantes e versáteis, oferece uma assinatura olfativa equilibrada que transmite personalidade e bom gosto desde as primeiras notas.
 

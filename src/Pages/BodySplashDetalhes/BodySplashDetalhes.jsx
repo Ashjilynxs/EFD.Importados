@@ -52,9 +52,13 @@ const { addToCart } = useCart();
   }, [bodysplash, quantity]);
 
   const handleAddToCart = () => {
-  if (!bodysplash || bodysplash.price === null) {
-    return;
-  }
+  if (
+  !bodysplash ||
+  bodysplash.price === null ||
+  !bodysplash.inStock
+) {
+  return;
+}
 
   addToCart(
     {
@@ -150,6 +154,23 @@ const seasons = bodysplash.season || [];
 
           <div className={styles.productInfo}>
             <span className={styles.brand}>{bodysplash.brand}</span>
+            <span className={styles.brand}>
+
+</span>
+
+<div
+  className={`${styles.stockStatus} ${
+    bodysplash.inStock
+      ? styles.inStock
+      : styles.outOfStock
+  }`}
+>
+  <span className={styles.stockDot}></span>
+
+  {bodysplash.inStock
+    ? "EM ESTOQUE"
+    : "ESGOTADO"}
+</div>
             <h1>{bodysplash.name}</h1>
             <div className={styles.divider} />
 
@@ -218,14 +239,22 @@ const seasons = bodysplash.season || [];
   </div>
 
   <button
-    type="button"
-    className={styles.buyButton}
-    onClick={handleAddToCart}
-    disabled={bodysplash.price === null}
-  >
-    <i className="bi bi-bag-plus" />
-    ADICIONAR AO CARRINHO
-  </button>
+  type="button"
+  className={styles.cartButton}
+  onClick={handleAddToCart}
+  disabled={
+    bodysplash.price === null ||
+    !bodysplash.inStock
+  }
+>
+  <i className="bi bi-bag-plus" />
+
+  {!bodysplash.inStock
+    ? "PRODUTO ESGOTADO"
+    : bodysplash.price === null
+    ? "PRODUTO INDISPONÍVEL"
+    : "ADICIONAR AO CARRINHO"}
+</button>
 </div>
 
             {totalPrice !== null && quantity > 1 && (

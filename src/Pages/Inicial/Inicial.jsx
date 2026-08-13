@@ -36,7 +36,7 @@ function Inicial() {
         transformar cada momento em uma experiência única.
     </p>
 
-    <a href="/perfumes" className="home-btn">
+    <a href="/perfumes" className="carousel-kit-botao">
         EXPLORAR PERFUMES
         <i className="bi bi-arrow-right"></i>
     </a>

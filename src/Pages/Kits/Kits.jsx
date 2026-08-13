@@ -12,6 +12,7 @@ const kits = [
     price: 110,
     oldPrice: null,
     image: "/radiantauraK.png",
+      inStock: true,
     description: `
 O Kit Radiant Aura foi desenvolvido para proporcionar uma experiência completa de cuidado e perfumação da pele. A combinação do Body Splash com a Loção Corporal oferece hidratação prolongada enquanto deixa uma fragrância delicada e envolvente ao longo do dia.
 
@@ -31,6 +32,7 @@ Ideal para uso diário ou para presentear alguém especial, o Kit Radiant Aura u
     quickdescription: "Body splash e creme corporal.",
     price: 110,
     oldPrice: null,
+      inStock: true,
     description: `
 O Kit Aries Shimmer foi criado para mulheres que gostam de destacar sua personalidade com brilho e sofisticação.
 
@@ -51,6 +53,7 @@ Uma combinação perfeita para ocasiões especiais ou para quem deseja adicionar
     quickdescription: "Perfume e creme corporal.",
     price: 110,
     image: "/honeydreamK.png",
+      inStock: true,
     description: `
 O Kit Honey Dream combina uma fragrância marcante e sofisticada com hidratação intensa para a pele. O Body Splash perfuma suavemente, enquanto a Loção Corporal ajuda a manter a pele hidratada, macia e delicadamente perfumada por muito mais tempo.
 
@@ -70,6 +73,7 @@ Além da excelente apresentação, é uma ótima opção para presentear ou tran
     quickdescription: "Body splash e creme corporal.",
     price: 110,
     oldPrice: null,
+      inStock: true,
     description: `
 O Kit Vanilla Dream reúne o Body Splash e a Loção Corporal em uma combinação elegante inspirada nas notas suaves e aconchegantes da baunilha.
 

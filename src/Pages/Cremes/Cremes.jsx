@@ -14,6 +14,7 @@ const cremes = [
     oldPrice: null,
     image: "/asadC.png",
     badge: "MAIS VENDIDO",
+    inStock: true,
 
     description: `O Asad Body Cream, da Ard Al Zaafaran, é um creme hidratante corporal premium inspirado na icônica fragrância Asad. Desenvolvido para proporcionar hidratação intensa e uma experiência sensorial sofisticada, une cuidado diário com a elegância da perfumaria árabe.
 
@@ -49,6 +50,7 @@ textureDescription: `O Ard Al Zaafaran Asad Body Cream possui uma textura rica e
     oldPrice: null,
     image: "/yaraC.png",
     badge: "MAIS VENDIDO",
+    inStock: true,
 
     description: `O Yara Body Cream é um creme hidratante corporal premium desenvolvido em parceria entre Lattafa Perfumes e Ard Al Zaafaran, duas das marcas mais reconhecidas da perfumaria árabe. Inspirado na icônica fragrância Yara, combina hidratação intensa com uma perfumação sofisticada, proporcionando uma experiência completa de cuidado e beleza.
 
@@ -81,6 +83,7 @@ textureDescription: `Com textura cremosa e toque aveludado, espalha facilmente s
     oldPrice: null,
     image: "/honeydreamC.png",
     badge: "DESTAQUE",
+    inStock: true,
 
     description: `O Stella Dustin Honey Dream Body Cream foi desenvolvido para proporcionar hidratação intensa e uma experiência única de cuidado diário. Sua fórmula nutritiva ajuda a manter a pele profundamente hidratada, macia e protegida contra o ressecamento, enquanto sua fragrância gourmand inspirada no mel dourado envolve a pele com um aroma delicado, aconchegante e sofisticado.
 
@@ -117,6 +120,7 @@ Sua fragrância gourmand combina notas adocicadas inspiradas no mel dourado, cri
     oldPrice: null,
     image: "/velvetdreamC.png",
     badge: "DESTAQUE",
+    inStock: true,
 
     description: `O Stella Dustin Velvet Dream Body Lotion foi desenvolvido para proporcionar hidratação intensa e uma experiência sensorial sofisticada em cada aplicação. Sua fórmula nutritiva ajuda a manter a pele profundamente hidratada, macia e protegida contra o ressecamento, enquanto sua fragrância elegante combina delicadas notas florais e frutadas que envolvem a pele com suavidade e sofisticação.
 
@@ -150,6 +154,7 @@ Sua fragrância combina notas florais delicadas e acordes frutados envolventes, 
     oldPrice: null,
     image: "/angeldreamC.png",
     badge: "DESTAQUE",
+    inStock: true,
 
     description: `O Stella Dustin Angel Dream Body Lotion foi desenvolvido para proporcionar hidratação intensa e uma experiência sensorial envolvente em cada aplicação. Sua fórmula nutritiva ajuda a manter a pele profundamente hidratada, macia e protegida contra o ressecamento, enquanto sua fragrância delicadamente adocicada envolve a pele com uma combinação elegante de notas suaves e sofisticadas.
 
@@ -183,6 +188,7 @@ Sua fragrância combina acordes doces e sofisticados, inspirados na delicadeza d
     oldPrice: null,
     image: "/shimariesC.png",
     badge: "PROMOÇÂO",
+    inStock: true,
 
     description: `A Stella Dustin Luxury Shimmer Aries Body Lotion foi desenvolvida para proporcionar hidratação intensa, brilho sofisticado e uma experiência sensorial marcante. Inspirada na força, coragem e personalidade do signo de Áries, sua fórmula exclusiva combina cuidados avançados para a pele com uma fragrância envolvente e um acabamento luminoso que valoriza a beleza natural.
 

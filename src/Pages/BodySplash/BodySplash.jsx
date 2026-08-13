@@ -12,6 +12,7 @@ const bodySplashes = [
   size: "250 ml",
   price: 100,
   image: "/barevanillaB.png",
+  inStock: true,
 
 
   profileDescription:
@@ -54,6 +55,7 @@ const bodySplashes = [
   size: "250 ml",
   price: 100,
   image: "/lovespellB.png",
+  inStock: true,
 
 
   profileDescription:
@@ -100,6 +102,7 @@ season: [
   size: "250 ml",
   price: 100,
   image: "/midnightbloomB.png",
+  inStock: true,
 
 
   profileDescription:
@@ -146,7 +149,7 @@ season: [
   size: "250 ml",
   price: 65.67,
   image: "/radiantauraB.png",
-
+  inStock: true,
 
   profileDescription:
   "Midnight Bloom de Victoria's Secret é um body splash Floral Feminino. Sua fragrância combina delicadas notas florais com um toque quente e aveludado de âmbar, criando um aroma sofisticado, misterioso e envolvente. Perfeito para quem busca uma essência elegante e marcante, ideal para destacar a feminilidade com um perfume confortável e irresistível, proporcionando uma sensação de charme e confiança a cada borrifada.",
