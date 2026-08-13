@@ -12,20 +12,20 @@ const steps = [
 const boxes = [
   {
     id: 1,
-    name: "Caixa de presente Black Gold",
+    name: "Noir Classic – Caixa Presente",
     description:
-      "Caixa presente com acabamento elegante e laço de cetim.",
-    price: 20,
-    image: "/caixa-preto-dourado.png",
+      "Caixa preta elegante com acabamento sofisticado e laço de cetim, perfeita para deixar seu kit ainda mais especial.",
+    price: 40,
+    image: "/caixa-preto-preto.png",
     label: null,
   },
   {
     id: 2,
-    name: "Royal Velvet Crimson",
+    name: "Noir Lux – Caixa Premium",
     description:
-      "Caixa vermelha premium com fita de cetim dourada e acabamento elegante.",
-    price: 35,
-    image: "/box-red-gold.png",
+      "Caixa premium com acabamento sofisticado, fita de cetim dourada e detalhes elegantes para tornar seu kit ainda mais especial.",
+    price: 59.90,
+    image: "/caixa-pretoo-douradoo.png",
   },
 ];
 
@@ -253,7 +253,7 @@ const extras = [
   },
   {
     id: 2,
-    name: "Mini Vinho",
+    name: "Rosa",
     description: "Uma opção elegante para completar o kit.",
     price: 35,
     image: "/mini-vinho.png",
